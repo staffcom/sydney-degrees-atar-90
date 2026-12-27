@@ -2,7 +2,10 @@
 
 A web page and a set of CSV files. They compare 67 types of degree in Sydney for 2027: who gets a job, what they earn, what work they do, and how much of that work AI could take over.
 
-- **Page:** https://staffcom.github.io/sydney-degrees-atar-90/
+- **Full study:** https://staffcom.github.io/sydney-degrees-atar-90/
+- **Ranked by salary:** https://staffcom.github.io/sydney-degrees-atar-90/salaries/
+- **Least affected by AI:** https://staffcom.github.io/sydney-degrees-atar-90/least-ai/
+- **Engineering report:** https://staffcom.github.io/sydney-degrees-atar-90/engineering/
 - **Data:** the [`data`](data) folder. Start with `data-dictionary.csv`, which explains each column.
 
 This is general information, not personal advice. Cut-offs and rules change, so check the live course page before you apply. The AI scenarios are a judgement, not a forecast. An AI model, Claude by Anthropic, did the research and built the page on 2026-12-27.
