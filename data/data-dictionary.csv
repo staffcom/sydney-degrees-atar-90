@@ -1,0 +1,156 @@
+﻿file,column,meaning,unit_or_year,source
+sydney-degrees-atar-90.csv,uac_code,"Course code to use when you apply. “direct” means apply to the university, not UAC",,UAC course search
+sydney-degrees-atar-90.csv,university,University,,UAC course search
+sydney-degrees-atar-90.csv,degree,Degree name,,UAC course search
+sydney-degrees-atar-90.csv,campus,"Campus. One row per course listing, so the same degree can appear at several campuses or twice at one campus",,UAC course search
+sydney-degrees-atar-90.csv,combined_degree,"Does the name include two awards, such as a double degree or a bachelor plus master’s?",yes or no,Our reading
+sydney-degrees-atar-90.csv,second_degree_type,"Type of the second degree, if any. Job and pay figures use the main type",,Our grouping
+sydney-degrees-atar-90.csv,years_full_time,"Length in years, full time",years,UAC course search
+sydney-degrees-atar-90.csv,start_date,First start date in 2027,date,UAC course search
+sydney-degrees-atar-90.csv,chance_with_atar_90,"Safe: the latest cut-off is 87 or lower. Borderline: it is above 87 and up to 90.5. Needs strong subjects: it is above 90.5, but strong marks in the right school subjects can close the gap, through bonus points or, at Macquarie, its Subject Advantage scheme. Long shot: they usually cannot, or no school leaver with an ATAR of about 90 got an offer last year. No ATAR rank: chosen in another way. Borderline does not test last year’s ATARs, so read the next columns too",,Our judgement from UAC data
+sydney-degrees-atar-90.csv,how_school_subjects_help,"What strong marks in the right school subjects can add at this university, under its 2027 rules. “Not checked” means that we did not read that university’s rules",,"University pages, December 2026"
+sydney-degrees-atar-90.csv,closed_to_new_applicants,"Had the last date for new applicants passed on 2026-12-27? Includes separate dates for auditions, tests and scholarships",yes or no,UAC course search and university pages
+sydney-degrees-atar-90.csv,closing_note,"Why the course is closed, or another date to know",,"University pages, December 2026"
+sydney-degrees-atar-90.csv,last_year_atars_before_bonus_points,"ATARs of recent school leavers who got an offer for 2026, before bonus points",,Our reading of UAC data
+sydney-degrees-atar-90.csv,maths_required,Lowest HSC maths level that the course requires,,Our reading of UAC data
+sydney-degrees-atar-90.csv,maths_expected,Lowest HSC maths level that the course expects (not required),,Our reading of UAC data
+sydney-degrees-atar-90.csv,extra_step_required,"Portfolio, audition, interview or test that you must do",,Our reading of UAC data
+sydney-degrees-atar-90.csv,extra_step_optional,Optional extra steps,,Our reading of UAC data
+sydney-degrees-atar-90.csv,fee_per_year_low_aud,"2027 student contribution for one full-time year, cheapest subject band",AUD,"Department of Education, 2027 allocation of units of study to funding clusters"
+sydney-degrees-atar-90.csv,fee_per_year_high_aud,"2027 student contribution for one full-time year, dearest subject band",AUD,"Department of Education, 2027 allocation of units of study to funding clusters"
+sydney-degrees-atar-90.csv,fee_total_low_aud,"Rough total for the degree: years multiplied by the low yearly fee, 2027 prices","AUD, estimate",Our calculation
+sydney-degrees-atar-90.csv,fee_total_high_aud,"Rough total for the degree: years multiplied by the high yearly fee, 2027 prices","AUD, estimate",Our calculation
+sydney-degrees-atar-90.csv,fee_type,Type of place. The fee figures only apply to Commonwealth supported places,,UAC course search
+sydney-degrees-atar-90.csv,finish_rate_university_pct,"Share of domestic bachelor students at this university who finished a degree within nine years, all fields","%, started 2017","Department of Education, Section 17"
+sydney-degrees-atar-90.csv,university_page,Course page at the university,link,
+sydney-degrees-atar-90.csv,uac_page,Course page at UAC. Check the live cut-off and rules there,link,
+sydney-degrees-atar-90.csv,degree_type,Our grouping of similar degrees (67 types),,Our grouping
+sydney-degrees-atar-90.csv,field,Broad field,,Our grouping
+sydney-degrees-atar-90.csv,full_time_work_6_months_pct,"Share of graduates in full-time work about 4 to 6 months after finishing, out of those who wanted full-time work. National figure for the closest survey field","%, 2025 survey",QILT Graduate Outcomes Survey 2025
+sydney-degrees-atar-90.csv,full_time_work_6_months_prev_year_pct,The same figure one year earlier,"%, 2024 survey",QILT Graduate Outcomes Survey 2025
+sydney-degrees-atar-90.csv,full_time_work_3_years_pct,"Share in full-time work about three years after finishing, out of those who wanted it","%, 2026 survey",QILT GOS-L 2026
+sydney-degrees-atar-90.csv,any_work_3_years_pct,"Share in any paid work about three years after finishing (even one hour a week), out of those in the labour force","%, 2026 survey",QILT GOS-L 2026
+sydney-degrees-atar-90.csv,survey_field_used,Survey field that the job rates and survey pay come from. Several health degrees share one broad field,,QILT
+sydney-degrees-atar-90.csv,graduate_level_job_5_years_pct,"Of the graduates whose job is published, the share in jobs that normally need a degree or diploma (skill level 1 or 2), five years after finishing. See jobs_data_coverage_pct","%, 2010 to 2017 graduates","Jobs and Skills Australia, tax records"
+sydney-degrees-atar-90.csv,start_pay_median_aud,Middle full-time pay about 4 to 6 months after finishing,"AUD a year, 2025 survey",QILT Graduate Outcomes Survey 2025
+sydney-degrees-atar-90.csv,pay_3_years_median_aud,Middle full-time pay about three years after finishing,"AUD a year, 2026 survey",QILT GOS-L 2026
+sydney-degrees-atar-90.csv,typical_pay_3_to_5_years_aud,"Our estimate of middle pay three to five years after finishing. Average of the survey (three years) and tax records (five years), scaled to 2026 survey dollars","AUD a year, estimate",Our calculation from QILT and Jobs and Skills Australia
+sydney-degrees-atar-90.csv,typical_pay_low_aud,One in four graduates earns less than this. Same scaling,"AUD a year, estimate",Our calculation
+sydney-degrees-atar-90.csv,typical_pay_high_aud,One in four graduates earns more than this. Same scaling,"AUD a year, estimate",Our calculation
+sydney-degrees-atar-90.csv,tax_pay_5_years_median_aud,"Middle income in tax records five years after finishing, before our scaling. Includes part-time workers. Leaves out business income. If a type covers several study fields, this is the average of their medians, weighted by people","AUD a year, 2020-21 dollars, 2010 to 2017 graduates","Jobs and Skills Australia, tax records"
+sydney-degrees-atar-90.csv,tax_pay_level,Which graduates the tax figure covers. Some small fields only have a figure for all degree levels together,,Jobs and Skills Australia
+sydney-degrees-atar-90.csv,people_in_tax_pay,Number of graduates behind the tax pay figure,people,Jobs and Skills Australia
+sydney-degrees-atar-90.csv,most_common_job,Most common job five years after finishing,,"Jobs and Skills Australia, tax records"
+sydney-degrees-atar-90.csv,most_common_job_pct,"Share of all graduates in paid work who hold that job, five years after finishing. The source hides small groups, so the true share can be a little higher",%,"Jobs and Skills Australia, tax records"
+sydney-degrees-atar-90.csv,top_10_jobs_1_year,"Ten most common jobs one year after finishing, as a share of all graduates in paid work",%,"Jobs and Skills Australia, tax records"
+sydney-degrees-atar-90.csv,top_10_jobs_5_years,"Ten most common jobs five years after finishing, as a share of all graduates in paid work",%,"Jobs and Skills Australia, tax records"
+sydney-degrees-atar-90.csv,people_in_jobs_data,"Number of graduates with a known job at five years. Under 1,000 is a small sample",people,Jobs and Skills Australia
+sydney-degrees-atar-90.csv,jobs_data_coverage_pct,"Share of graduates in paid work whose job is published. Below 67%, treat the job list with care","%, five years after finishing","Jobs and Skills Australia, tax records"
+sydney-degrees-atar-90.csv,borrowed_or_small_data,Flag when the jobs data are borrowed from a related field or come from few people,,Our flag
+sydney-degrees-atar-90.csv,jobs_in_national_shortage_pct,Share of the graduate-level jobs from this degree that were rated in national shortage in 2026,%,"Jobs and Skills Australia, Occupation Shortage List 2026"
+sydney-degrees-atar-90.csv,main_job_shortage_rating,National shortage rating of the main graduate-level job group,2026,"Jobs and Skills Australia, Occupation Shortage List 2026"
+sydney-degrees-atar-90.csv,job_growth_10_years_pct,Projected growth in these jobs over about ten years. The projections do not include AI,%,Jobs and Skills Australia employment projections
+sydney-degrees-atar-90.csv,first_jobs_in_weak_roles_pct,"Of the graduates whose first job is published, the share in clerical, call centre, checkout, sales support and similar roles where hiring of young people already looks weak",%,Our calculation
+sydney-degrees-atar-90.csv,ai_effect,"How much AI could cut graduate hiring for these jobs, on the average of the middle and fast scenarios. Low: 90% or more of hiring is left. Moderate: 65 to 90%. High: 45 to 65%. Very high: under 45%. We show the label that came up most often in 1,000 tests",,Our judgement from the scores below
+sydney-degrees-atar-90.csv,ai_effect_could_also_be,Any other label that came up in at least 20% of the tests. Blank means the label is stable,,Our stress test
+sydney-degrees-atar-90.csv,ai_effect_tests_that_agree_pct,"Share of the 1,000 tests that gave the label in ai_effect",%,Our stress test
+sydney-degrees-atar-90.csv,ai_task_exposure_0_100,"How much of the daily work AI could do, ranked against all jobs. 100 = most exposed job. This is not a forecast of job losses",0 to 100,Our average of four studies
+sydney-degrees-atar-90.csv,protection_0_100,"How well hands-on work, face-to-face contact and licences protect the jobs. 100 = best protected",0 to 100,Our score from O*NET and licence rules
+sydney-degrees-atar-90.csv,hiring_left_slow_pct,Graduate hiring that would remain if AI improves slowly,"% of today, judgement",Our scenario
+sydney-degrees-atar-90.csv,hiring_left_middle_pct,Graduate hiring that would remain if AI keeps improving at a steady pace,"% of today, judgement",Our scenario
+sydney-degrees-atar-90.csv,hiring_left_fast_pct,Graduate hiring that would remain if AI can do complete computer jobs within a few years. We assume that at least one job in eight always remains,"% of today, judgement",Our scenario
+sydney-degrees-atar-90.csv,hiring_left_robots_pct,"As fast, but robots also become good at physical work","% of today, judgement",Our scenario
+sydney-degrees-atar-90.csv,rank_today,"Rank of 66 degree types on jobs multiplied by pay, with no AI effect",1 = best,Our calculation
+sydney-degrees-atar-90.csv,rank_slow_ai,The same rank after the slow AI scenario,1 = best,Our calculation
+sydney-degrees-atar-90.csv,rank_middle_ai,The same rank after the middle AI scenario,1 = best,Our calculation
+sydney-degrees-atar-90.csv,rank_fast_ai,The same rank after the fast AI scenario,1 = best,Our calculation
+sydney-degrees-atar-90.csv,rank_robots,The same rank after the robots scenario,1 = best,Our calculation
+sydney-degrees-atar-90.csv,top_third_in_every_scenario_pct,"We changed our assumptions 1,000 times in each of four scenarios. This is the lowest of the four results: how often the degree stayed in the top third in its worst scenario",% of tests,Our stress test
+sydney-degrees-atar-90.csv,more_study_needed,Do you need more study after this degree for its main job?,,Our reading of course pages and rules
+sydney-degrees-atar-90.csv,licence_or_register,"Licence, register or extra step for the main job. “None needed” means that the law does not ask for one",,Our reading of official rules
+sydney-degrees-atar-90.csv,what_to_know,The main point to know before you choose,,Our summary
+sydney-degrees-atar-90.csv,ai_note,How AI is likely to change the work,,Our judgement
+sydney-degrees-atar-90.csv,finish_rate_field_pct,Share of domestic bachelor students in this broad field who finished a degree within nine years,"%, started 2017","Department of Education, Section 17"
+degree-types.csv,degree_type,Our grouping of similar degrees (67 types),,Our grouping
+degree-types.csv,field,Broad field,,Our grouping
+degree-types.csv,courses,Number of listings in this study,,Our count
+degree-types.csv,courses_safe,Listings rated Safe,,
+degree-types.csv,courses_borderline,Listings rated Borderline,,
+degree-types.csv,courses_need_strong_subjects,Listings rated Needs strong subjects,,
+degree-types.csv,courses_long_shot,Listings rated Long shot,,
+degree-types.csv,courses_no_atar_rank,Listings with no ATAR rank,,
+degree-types.csv,courses_closed,Listings that no longer took new applicants on 2026-12-27,,
+degree-types.csv,best_open_chance,Best chance among courses that are still open,,Our judgement
+degree-types.csv,full_time_work_6_months_pct,"Share of graduates in full-time work about 4 to 6 months after finishing, out of those who wanted full-time work. National figure for the closest survey field","%, 2025 survey",QILT Graduate Outcomes Survey 2025
+degree-types.csv,full_time_work_6_months_prev_year_pct,The same figure one year earlier,"%, 2024 survey",QILT Graduate Outcomes Survey 2025
+degree-types.csv,full_time_work_3_years_pct,"Share in full-time work about three years after finishing, out of those who wanted it","%, 2026 survey",QILT GOS-L 2026
+degree-types.csv,any_work_3_years_pct,"Share in any paid work about three years after finishing (even one hour a week), out of those in the labour force","%, 2026 survey",QILT GOS-L 2026
+degree-types.csv,survey_field_used,Survey field that the job rates and survey pay come from. Several health degrees share one broad field,,QILT
+degree-types.csv,graduate_level_job_5_years_pct,"Of the graduates whose job is published, the share in jobs that normally need a degree or diploma (skill level 1 or 2), five years after finishing. See jobs_data_coverage_pct","%, 2010 to 2017 graduates","Jobs and Skills Australia, tax records"
+degree-types.csv,start_pay_median_aud,Middle full-time pay about 4 to 6 months after finishing,"AUD a year, 2025 survey",QILT Graduate Outcomes Survey 2025
+degree-types.csv,pay_3_years_median_aud,Middle full-time pay about three years after finishing,"AUD a year, 2026 survey",QILT GOS-L 2026
+degree-types.csv,typical_pay_3_to_5_years_aud,"Our estimate of middle pay three to five years after finishing. Average of the survey (three years) and tax records (five years), scaled to 2026 survey dollars","AUD a year, estimate",Our calculation from QILT and Jobs and Skills Australia
+degree-types.csv,typical_pay_low_aud,One in four graduates earns less than this. Same scaling,"AUD a year, estimate",Our calculation
+degree-types.csv,typical_pay_high_aud,One in four graduates earns more than this. Same scaling,"AUD a year, estimate",Our calculation
+degree-types.csv,tax_pay_5_years_median_aud,"Middle income in tax records five years after finishing, before our scaling. Includes part-time workers. Leaves out business income. If a type covers several study fields, this is the average of their medians, weighted by people","AUD a year, 2020-21 dollars, 2010 to 2017 graduates","Jobs and Skills Australia, tax records"
+degree-types.csv,tax_pay_level,Which graduates the tax figure covers. Some small fields only have a figure for all degree levels together,,Jobs and Skills Australia
+degree-types.csv,people_in_tax_pay,Number of graduates behind the tax pay figure,people,Jobs and Skills Australia
+degree-types.csv,most_common_job,Most common job five years after finishing,,"Jobs and Skills Australia, tax records"
+degree-types.csv,most_common_job_pct,"Share of all graduates in paid work who hold that job, five years after finishing. The source hides small groups, so the true share can be a little higher",%,"Jobs and Skills Australia, tax records"
+degree-types.csv,top_10_jobs_1_year,"Ten most common jobs one year after finishing, as a share of all graduates in paid work",%,"Jobs and Skills Australia, tax records"
+degree-types.csv,top_10_jobs_5_years,"Ten most common jobs five years after finishing, as a share of all graduates in paid work",%,"Jobs and Skills Australia, tax records"
+degree-types.csv,people_in_jobs_data,"Number of graduates with a known job at five years. Under 1,000 is a small sample",people,Jobs and Skills Australia
+degree-types.csv,jobs_data_coverage_pct,"Share of graduates in paid work whose job is published. Below 67%, treat the job list with care","%, five years after finishing","Jobs and Skills Australia, tax records"
+degree-types.csv,borrowed_or_small_data,Flag when the jobs data are borrowed from a related field or come from few people,,Our flag
+degree-types.csv,jobs_in_national_shortage_pct,Share of the graduate-level jobs from this degree that were rated in national shortage in 2026,%,"Jobs and Skills Australia, Occupation Shortage List 2026"
+degree-types.csv,main_job_shortage_rating,National shortage rating of the main graduate-level job group,2026,"Jobs and Skills Australia, Occupation Shortage List 2026"
+degree-types.csv,job_growth_10_years_pct,Projected growth in these jobs over about ten years. The projections do not include AI,%,Jobs and Skills Australia employment projections
+degree-types.csv,first_jobs_in_weak_roles_pct,"Of the graduates whose first job is published, the share in clerical, call centre, checkout, sales support and similar roles where hiring of young people already looks weak",%,Our calculation
+degree-types.csv,ai_effect,"How much AI could cut graduate hiring for these jobs, on the average of the middle and fast scenarios. Low: 90% or more of hiring is left. Moderate: 65 to 90%. High: 45 to 65%. Very high: under 45%. We show the label that came up most often in 1,000 tests",,Our judgement from the scores below
+degree-types.csv,ai_effect_could_also_be,Any other label that came up in at least 20% of the tests. Blank means the label is stable,,Our stress test
+degree-types.csv,ai_effect_tests_that_agree_pct,"Share of the 1,000 tests that gave the label in ai_effect",%,Our stress test
+degree-types.csv,ai_task_exposure_0_100,"How much of the daily work AI could do, ranked against all jobs. 100 = most exposed job. This is not a forecast of job losses",0 to 100,Our average of four studies
+degree-types.csv,protection_0_100,"How well hands-on work, face-to-face contact and licences protect the jobs. 100 = best protected",0 to 100,Our score from O*NET and licence rules
+degree-types.csv,hiring_left_slow_pct,Graduate hiring that would remain if AI improves slowly,"% of today, judgement",Our scenario
+degree-types.csv,hiring_left_middle_pct,Graduate hiring that would remain if AI keeps improving at a steady pace,"% of today, judgement",Our scenario
+degree-types.csv,hiring_left_fast_pct,Graduate hiring that would remain if AI can do complete computer jobs within a few years. We assume that at least one job in eight always remains,"% of today, judgement",Our scenario
+degree-types.csv,hiring_left_robots_pct,"As fast, but robots also become good at physical work","% of today, judgement",Our scenario
+degree-types.csv,rank_today,"Rank of 66 degree types on jobs multiplied by pay, with no AI effect",1 = best,Our calculation
+degree-types.csv,rank_slow_ai,The same rank after the slow AI scenario,1 = best,Our calculation
+degree-types.csv,rank_middle_ai,The same rank after the middle AI scenario,1 = best,Our calculation
+degree-types.csv,rank_fast_ai,The same rank after the fast AI scenario,1 = best,Our calculation
+degree-types.csv,rank_robots,The same rank after the robots scenario,1 = best,Our calculation
+degree-types.csv,top_third_in_every_scenario_pct,"We changed our assumptions 1,000 times in each of four scenarios. This is the lowest of the four results: how often the degree stayed in the top third in its worst scenario",% of tests,Our stress test
+degree-types.csv,more_study_needed,Do you need more study after this degree for its main job?,,Our reading of course pages and rules
+degree-types.csv,licence_or_register,"Licence, register or extra step for the main job. “None needed” means that the law does not ask for one",,Our reading of official rules
+degree-types.csv,what_to_know,The main point to know before you choose,,Our summary
+degree-types.csv,ai_note,How AI is likely to change the work,,Our judgement
+degree-types.csv,finish_rate_field_pct,Share of domestic bachelor students in this broad field who finished a degree within nine years,"%, started 2017","Department of Education, Section 17"
+jobs-after-each-degree.csv,degree_type,Degree type,,
+jobs-after-each-degree.csv,years_after_finishing,1 or 5,years,"Jobs and Skills Australia, tax records"
+jobs-after-each-degree.csv,rank,1 = most common job,,
+jobs-after-each-degree.csv,job,Job,,"Jobs and Skills Australia, tax records"
+jobs-after-each-degree.csv,share_of_graduates_pct,Share of all graduates of this degree type in paid work who hold this job,"%, 2010 to 2017 graduates","Jobs and Skills Australia, tax records"
+jobs-after-each-degree.csv,job_code_anzsco,Four-digit Australian job code of the group,,ABS ANZSCO
+jobs-after-each-degree.csv,ai_task_exposure_0_100,"How much of the daily work AI could do, ranked against all jobs",0 to 100,Our average of four studies
+jobs-after-each-degree.csv,protection_0_100,"How well hands-on work, face-to-face contact and licences protect the job",0 to 100,Our score
+jobs-after-each-degree.csv,shortage_rating_2026,National shortage rating,2026,"Jobs and Skills Australia, Occupation Shortage List 2026"
+jobs-ai-scores.csv,job_code_anzsco,"Australian job code. Four digits is a group of jobs. Six digits is a single job that we matched on its own, because its group mixes very different work",,ABS ANZSCO
+jobs-ai-scores.csv,job_group,Job or job group,,ABS ANZSCO
+jobs-ai-scores.csv,ai_task_exposure_0_100,"Our average of the four study scores, as a rank against all jobs",0 to 100,Our calculation
+jobs-ai-scores.csv,study_jsa_automation,Rank on the Jobs and Skills Australia automation score,0 to 100,Jobs and Skills Australia 2025
+jobs-ai-scores.csv,study_ilo_2025,Rank on the ILO score,0 to 100,"ILO 2025, adapted"
+jobs-ai-scores.csv,study_microsoft,Rank on the Microsoft score,0 to 100,"Tomlinson and others 2025, adapted"
+jobs-ai-scores.csv,study_anthropic,Rank on observed AI use in the Anthropic Economic Index,0 to 100,"Anthropic Economic Index, adapted"
+jobs-ai-scores.csv,physical_work_0_100,"How much the job needs a person to be there and do physical work, as a rank. Includes half of the score for closeness to people. Engineers, surveyors and field scientists get 15 extra points, because the US data understate site work",0 to 100,"O*NET 31.1, modified"
+jobs-ai-scores.csv,face_to_face_0_100,"How much the job needs face-to-face care, trust or service, as a rank. Includes the other half of the score for closeness to people",0 to 100,"O*NET 31.1, modified"
+jobs-ai-scores.csv,licence_needed,Yes = the law stops anyone without a licence or registration. Partly = the law reserves part of the work or sets staff numbers,,Our reading of Australian rules
+jobs-ai-scores.csv,robot_exposure_0_100,"How much of the work robots could do, as a rank",0 to 100,"Anthropic, What work can robots do? (2026), adapted"
+jobs-ai-scores.csv,protection_0_100,Overall protection score,0 to 100,Our score
+jobs-ai-scores.csv,hiring_left_slow_pct,"Graduate hiring left, slow AI","% of today, judgement",Our scenario
+jobs-ai-scores.csv,hiring_left_middle_pct,"Graduate hiring left, middle AI","% of today, judgement",Our scenario
+jobs-ai-scores.csv,hiring_left_fast_pct,"Graduate hiring left, fast AI","% of today, judgement",Our scenario
+jobs-ai-scores.csv,hiring_left_robots_pct,"Graduate hiring left, fast AI plus robots","% of today, judgement",Our scenario
+jobs-ai-scores.csv,shortage_rating_2026,National shortage rating,2026,"Jobs and Skills Australia, Occupation Shortage List 2026"
+jobs-ai-scores.csv,shortage_history_2021_to_2026,"One letter per year. S = shortage, R = regions only, N = no shortage, M = cities only",,Jobs and Skills Australia
+jobs-ai-scores.csv,job_growth_10_years_pct,"Projected growth over about ten years, without AI",%,Jobs and Skills Australia

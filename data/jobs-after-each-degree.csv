@@ -1,0 +1,1223 @@
+﻿degree_type,years_after_finishing,rank,job,share_of_graduates_pct,job_code_anzsco,ai_task_exposure_0_100,protection_0_100,shortage_rating_2026
+Nursing,1,1,Registered nurse,76.9,2544,37,100,In shortage
+Nursing,1,2,Midwife,3.1,2541,42,100,In shortage
+Nursing,1,3,Nursing support worker,3.0,4233,13,100,Not in shortage
+Nursing,1,4,Aged or disabled carer,2.2,4231,16,100,In shortage
+Nursing,1,5,Enrolled nurse,2.0,4114,14,100,Shortage in regions only
+Nursing,1,6,Paramedic or ambulance officer,0.9,4111,19,100,In shortage
+Nursing,1,7,Nurse educator,0.8,2542,62,100,Not in shortage
+Nursing,1,8,Sales assistant,0.7,6211,78,100,Not rated
+Nursing,1,9,General clerk,0.6,5311,95,41,Not in shortage
+Nursing,1,10,Nursing clinical director,0.5,1342,54,49,Not in shortage
+Nursing,5,1,Registered nurse,80.9,2544,37,100,In shortage
+Nursing,5,2,Midwife,3.2,2541,42,100,In shortage
+Nursing,5,3,Paramedic or ambulance officer,1.3,4111,19,100,In shortage
+Nursing,5,4,Nursing clinical director,1.2,1342,54,49,Not in shortage
+Nursing,5,5,Nurse educator,1.1,2542,62,100,Not in shortage
+Nursing,5,6,Nurse manager,1.0,2543,49,50,Not in shortage
+Nursing,5,7,Aged or disabled carer,0.9,4231,16,100,In shortage
+Nursing,5,8,Nursing support worker,0.9,4233,13,100,Not in shortage
+Nursing,5,9,Enrolled nurse,0.8,4114,14,100,Shortage in regions only
+Nursing,5,10,General clerk,0.4,5311,95,41,Not in shortage
+Midwifery,1,1,Midwife,65.8,2541,42,100,In shortage
+Midwifery,1,2,Registered nurse,24.0,2544,37,100,In shortage
+Midwifery,1,3,General clerk,0.7,5311,95,41,Not in shortage
+Midwifery,1,4,Nursing support worker,0.5,4233,13,100,Not in shortage
+Midwifery,1,5,Sales assistant,0.5,6211,78,100,Not rated
+Midwifery,1,6,Paramedic or ambulance officer,0.4,4111,19,100,In shortage
+Midwifery,1,7,University lecturer,0.2,2421,80,15,Not in shortage
+Midwifery,1,8,Nurse manager,0.2,2543,49,50,Not in shortage
+Midwifery,1,9,Nursing clinical director,0.2,1342,54,49,Not in shortage
+Midwifery,1,10,Nurse educator,0.2,2542,62,100,Not in shortage
+Midwifery,5,1,Midwife,70.1,2541,42,100,In shortage
+Midwifery,5,2,Registered nurse,19.2,2544,37,100,In shortage
+Midwifery,5,3,General clerk,0.5,5311,95,41,Not in shortage
+Midwifery,5,4,Nurse manager,0.5,2543,49,50,Not in shortage
+Midwifery,5,5,University lecturer,0.4,2421,80,15,Not in shortage
+Midwifery,5,6,Paramedic or ambulance officer,0.4,4111,19,100,In shortage
+Midwifery,5,7,Nursing clinical director,0.4,1342,54,49,Not in shortage
+Midwifery,5,8,Nurse educator,0.4,2542,62,100,Not in shortage
+Midwifery,5,9,Nursing support worker,0.2,4233,13,100,Not in shortage
+Midwifery,5,10,Sales assistant,0.2,6211,78,100,Not rated
+Paramedicine,1,1,Paramedic or ambulance officer,76.0,4111,19,100,In shortage
+Paramedicine,1,2,Registered nurse,2.8,2544,37,100,In shortage
+Paramedicine,1,3,Sales assistant,1.5,6211,78,100,Not rated
+Paramedicine,1,4,General clerk,0.6,5311,95,41,Not in shortage
+Paramedicine,1,5,Emergency service worker,0.5,4412,9,100,Not in shortage
+Paramedicine,1,6,Enrolled nurse,0.3,4114,14,100,Shortage in regions only
+Paramedicine,1,7,Police officer,0.2,4413,35,100,Not in shortage
+Paramedicine,1,8,Program or project administrator,0.2,5111,75,0,Not in shortage
+Paramedicine,1,9,Office manager,0.2,5121,64,78,Not in shortage
+Paramedicine,5,1,Paramedic or ambulance officer,83.6,4111,19,100,In shortage
+Paramedicine,5,2,Registered nurse,1.7,2544,37,100,In shortage
+Paramedicine,5,3,Police officer,0.5,4413,35,100,Not in shortage
+Paramedicine,5,4,Program or project administrator,0.5,5111,75,0,Not in shortage
+Paramedicine,5,5,General clerk,0.3,5311,95,41,Not in shortage
+Paramedicine,5,6,Emergency service worker,0.3,4412,9,100,Not in shortage
+Paramedicine,5,7,Enrolled nurse,0.3,4114,14,100,Shortage in regions only
+Paramedicine,5,8,Sales assistant,0.2,6211,78,100,Not rated
+Paramedicine,5,9,Office manager,0.2,5121,64,78,Not in shortage
+Physiotherapy,1,1,Physiotherapist,87.2,2525,43,100,In shortage
+Physiotherapy,1,2,Therapy aide,1.0,4233,13,100,Not in shortage
+Physiotherapy,1,3,Sales assistant,1.0,6211,78,100,Not rated
+Physiotherapy,1,4,Life scientist,0.9,2345,61,46,Not in shortage
+Physiotherapy,1,5,General clerk,0.6,5311,95,41,Not in shortage
+Physiotherapy,1,6,Fitness instructor,0.4,4521,26,100,Not in shortage
+Physiotherapy,1,7,Exercise physiologist,0.3,2349,27,100,Shortage in regions only
+Physiotherapy,1,8,University lecturer,0.1,2421,80,15,Not in shortage
+Physiotherapy,5,1,Physiotherapist,90.5,2525,43,100,In shortage
+Physiotherapy,5,2,Life scientist,0.8,2345,61,46,Not in shortage
+Physiotherapy,5,3,Exercise physiologist,0.3,2349,27,100,Shortage in regions only
+Physiotherapy,5,4,Fitness instructor,0.2,4521,26,100,Not in shortage
+Physiotherapy,5,5,Therapy aide,0.2,4233,13,100,Not in shortage
+Physiotherapy,5,6,General clerk,0.2,5311,95,41,Not in shortage
+Physiotherapy,5,7,University lecturer,0.2,2421,80,15,Not in shortage
+Physiotherapy,5,8,Sales assistant,0.1,6211,78,100,Not rated
+Occupational therapy,1,1,Occupational therapist,77.7,2524,27,100,In shortage
+Occupational therapy,1,2,Welfare support worker,1.9,4117,55,77,Not in shortage
+Occupational therapy,1,3,Sales assistant,1.9,6211,78,100,Not rated
+Occupational therapy,1,4,Aged or disabled carer,1.5,4231,16,100,In shortage
+Occupational therapy,1,5,General clerk,0.9,5311,95,41,Not in shortage
+Occupational therapy,1,6,Registered nurse,0.5,2544,37,100,In shortage
+Occupational therapy,1,7,Physiotherapist,0.5,2525,43,100,In shortage
+Occupational therapy,1,8,Occupational health and safety adviser,0.5,2513,39,85,Not in shortage
+Occupational therapy,1,9,Complementary health therapist,0.5,2522,26,100,Not in shortage
+Occupational therapy,1,10,Rehabilitation counsellor,0.4,2721,46,25,Not in shortage
+Occupational therapy,5,1,Occupational therapist,87.5,2524,27,100,In shortage
+Occupational therapy,5,2,Welfare support worker,1.0,4117,55,77,Not in shortage
+Occupational therapy,5,3,Aged or disabled carer,0.7,4231,16,100,In shortage
+Occupational therapy,5,4,Occupational health and safety adviser,0.6,2513,39,85,Not in shortage
+Occupational therapy,5,5,Complementary health therapist,0.4,2522,26,100,Not in shortage
+Occupational therapy,5,6,Registered nurse,0.3,2544,37,100,In shortage
+Occupational therapy,5,7,Physiotherapist,0.3,2525,43,100,In shortage
+Occupational therapy,5,8,Health and welfare services manager,0.3,1342,54,49,Not in shortage
+Occupational therapy,5,9,Rehabilitation counsellor,0.3,2721,46,25,Not in shortage
+Occupational therapy,5,10,Office manager,0.3,5121,64,78,Not in shortage
+Speech pathology and audiology,1,1,Speech pathologist,80.7,2527,29,100,In shortage
+Speech pathology and audiology,1,2,General clerk,1.5,5311,95,41,Not in shortage
+Speech pathology and audiology,1,3,Aged or disabled carer,0.6,4231,16,100,In shortage
+Speech pathology and audiology,1,4,Office manager,0.4,5121,64,78,Not in shortage
+Speech pathology and audiology,1,5,University lecturer,0.2,2421,80,15,Not in shortage
+Speech pathology and audiology,1,6,Child care worker,0.2,4211,28,100,In shortage
+Speech pathology and audiology,1,7,Physiotherapist,0.2,2525,43,100,In shortage
+Speech pathology and audiology,1,8,Program or project administrator,0.2,5111,75,0,Not in shortage
+Speech pathology and audiology,5,1,Speech pathologist,87.5,2527,29,100,In shortage
+Speech pathology and audiology,5,2,General clerk,0.7,5311,95,41,Not in shortage
+Speech pathology and audiology,5,3,Program or project administrator,0.7,5111,75,0,Not in shortage
+Speech pathology and audiology,5,4,University lecturer,0.4,2421,80,15,Not in shortage
+Speech pathology and audiology,5,5,Office manager,0.4,5121,64,78,Not in shortage
+Speech pathology and audiology,5,6,Aged or disabled carer,0.2,4231,16,100,In shortage
+Speech pathology and audiology,5,7,Child care worker,0.2,4211,28,100,In shortage
+Speech pathology and audiology,5,8,Physiotherapist,0.2,2525,43,100,In shortage
+Podiatry,1,1,Podiatrist,83.2,2526,24,100,In shortage
+Podiatry,1,2,Registered nurse,0.7,2544,37,100,In shortage
+Podiatry,5,1,Podiatrist,85.2,2526,24,100,In shortage
+Podiatry,5,2,Registered nurse,0.7,2544,37,100,In shortage
+Medical imaging and sonography,1,1,Radiographer or sonographer,80.6,2512,23,100,In shortage
+Medical imaging and sonography,1,2,Other medical practitioner,3.7,2539,36,100,In shortage
+Medical imaging and sonography,1,3,Medical technician,2.1,3112,24,100,Not in shortage
+Medical imaging and sonography,1,4,Sales assistant,0.9,6211,78,100,Not rated
+Medical imaging and sonography,1,5,Physicist,0.7,2349,67,0,Shortage in regions only
+Medical imaging and sonography,1,6,General clerk,0.7,5311,95,41,Not in shortage
+Medical imaging and sonography,1,7,Secretary,0.4,5212,90,58,Not in shortage
+Medical imaging and sonography,1,8,Medical receptionist,0.4,5421,90,53,Not in shortage
+Medical imaging and sonography,1,9,Registered nurse,0.2,2544,37,100,In shortage
+Medical imaging and sonography,1,10,Medical laboratory scientist,0.2,2346,44,55,Not in shortage
+Medical imaging and sonography,5,1,Radiographer or sonographer,84.2,2512,23,100,In shortage
+Medical imaging and sonography,5,2,Other medical practitioner,3.1,2539,36,100,In shortage
+Medical imaging and sonography,5,3,Medical technician,1.9,3112,24,100,Not in shortage
+Medical imaging and sonography,5,4,Physicist,0.7,2349,67,0,Shortage in regions only
+Medical imaging and sonography,5,5,Medical laboratory scientist,0.4,2346,44,55,Not in shortage
+Medical imaging and sonography,5,6,Sales assistant,0.4,6211,78,100,Not rated
+Medical imaging and sonography,5,7,Registered nurse,0.2,2544,37,100,In shortage
+Medical imaging and sonography,5,8,Secretary,0.2,5212,90,58,Not in shortage
+Medical imaging and sonography,5,9,Medical receptionist,0.2,5421,90,53,Not in shortage
+Medical imaging and sonography,5,10,General clerk,0.2,5311,95,41,Not in shortage
+Oral health,1,1,Dental hygienist or therapist,75.8,4112,4,100,In shortage
+Oral health,1,2,Dental assistant,14.2,4232,18,100,Not in shortage
+Oral health,1,3,Dentist,3.2,2523,12,100,In shortage
+Oral health,5,1,Dental hygienist or therapist,83.9,4112,4,100,In shortage
+Oral health,5,2,Dental assistant,4.9,4232,18,100,Not in shortage
+Oral health,5,3,Dentist,4.9,2523,12,100,In shortage
+Pharmacy,1,1,Pharmacist (mostly retail),72.3,2515,60,87,In shortage
+Pharmacy,1,2,Pharmacy sales assistant,12.9,6214,70,100,Not in shortage
+Pharmacy,1,3,Chemist,1.4,2342,67,64,Not in shortage
+Pharmacy,1,4,Pharmacy technician,1.1,3112,49,98,Not in shortage
+Pharmacy,1,5,Sales assistant,1.0,6211,78,100,Not rated
+Pharmacy,1,6,General clerk,0.8,5311,95,41,Not in shortage
+Pharmacy,1,7,University lecturer or tutor,0.5,2421,80,15,Not in shortage
+Pharmacy,1,8,Life scientist,0.4,2345,61,46,Not in shortage
+Pharmacy,1,9,Medical laboratory scientist,0.4,2346,44,55,Not in shortage
+Pharmacy,1,10,Medical sales representative,0.3,2254,93,0,Not in shortage
+Pharmacy,5,1,Pharmacist (mostly retail),81.3,2515,60,87,In shortage
+Pharmacy,5,2,Pharmacy sales assistant,2.8,6214,70,100,Not in shortage
+Pharmacy,5,3,Chemist,1.5,2342,67,64,Not in shortage
+Pharmacy,5,4,Medical sales representative,1.1,2254,93,0,Not in shortage
+Pharmacy,5,5,University lecturer,0.8,2421,80,15,Not in shortage
+Pharmacy,5,6,Pharmacy technician,0.5,3112,49,98,Not in shortage
+Pharmacy,5,7,Life scientist,0.4,2345,61,46,Not in shortage
+Pharmacy,5,8,General clerk,0.4,5311,95,41,Not in shortage
+Pharmacy,5,9,Sales assistant,0.3,6211,78,100,Not rated
+Pharmacy,5,10,Medical laboratory scientist,0.3,2346,44,55,Not in shortage
+Exercise and sport science,1,1,Exercise physiologist,16.9,2349,39,70,Shortage in regions only
+Exercise and sport science,1,2,Fitness instructor,8.6,4521,26,100,Not in shortage
+Exercise and sport science,1,3,Sales assistant,5.5,6211,78,100,Not rated
+Exercise and sport science,1,4,Sports coach or instructor,5.1,4523,40,74,In shortage
+Exercise and sport science,1,5,Secondary school teacher,3.3,2414,59,85,In shortage
+Exercise and sport science,1,6,General clerk,2.6,5311,95,41,Not in shortage
+Exercise and sport science,1,7,Cardiac technician,2.1,3112,23,100,Not in shortage
+Exercise and sport science,1,8,University lecturer or tutor,1.9,2421,80,15,Not in shortage
+Exercise and sport science,1,9,Sports administrator,1.7,1399,57,43,Not in shortage
+Exercise and sport science,1,10,Sportsperson,1.5,4524,31,100,Not in shortage
+Exercise and sport science,5,1,Exercise physiologist,18.9,2349,32,87,Shortage in regions only
+Exercise and sport science,5,2,Fitness instructor,5.3,4521,26,100,Not in shortage
+Exercise and sport science,5,3,Sports coach or instructor,4.1,4523,40,74,In shortage
+Exercise and sport science,5,4,Secondary school teacher,3.9,2414,59,85,In shortage
+Exercise and sport science,5,5,Sports administrator,2.1,1399,57,43,Not in shortage
+Exercise and sport science,5,6,University lecturer,2.1,2421,80,15,Not in shortage
+Exercise and sport science,5,7,General clerk,2.1,5311,95,41,Not in shortage
+Exercise and sport science,5,8,Cardiac technician,1.9,3112,23,100,Not in shortage
+Exercise and sport science,5,9,Sales assistant,1.9,6211,78,100,Not rated
+Exercise and sport science,5,10,Program or project administrator,1.6,5111,75,0,Not in shortage
+Nutrition and dietetics,1,1,Dietitian,38.8,2511,73,54,Not in shortage
+Nutrition and dietetics,1,2,Sales assistant,5.0,6211,78,100,Not rated
+Nutrition and dietetics,1,3,General clerk,4.1,5311,95,41,Not in shortage
+Nutrition and dietetics,1,4,Receptionist,2.0,5421,90,53,Not in shortage
+Nutrition and dietetics,1,5,Waiter,1.7,4315,43,100,Not in shortage
+Nutrition and dietetics,1,6,Program or project administrator,1.7,5111,75,0,Not in shortage
+Nutrition and dietetics,1,7,Health promotion officer,1.5,2519,35,100,Not in shortage
+Nutrition and dietetics,1,8,Food technologist,1.5,2342,57,71,Not in shortage
+Nutrition and dietetics,1,9,Pharmacy sales assistant,1.5,6214,70,100,Not in shortage
+Nutrition and dietetics,1,10,Other sales worker,1.5,6219,82,100,Not rated
+Nutrition and dietetics,5,1,Dietitian,42.4,2511,73,54,Not in shortage
+Nutrition and dietetics,5,2,Program or project administrator,3.7,5111,75,0,Not in shortage
+Nutrition and dietetics,5,3,General clerk,3.0,5311,95,41,Not in shortage
+Nutrition and dietetics,5,4,Sales assistant,1.9,6211,78,100,Not rated
+Nutrition and dietetics,5,5,Food technologist,1.9,2342,57,71,Not in shortage
+Nutrition and dietetics,5,6,Office manager,1.6,5121,64,78,Not in shortage
+Nutrition and dietetics,5,7,Health promotion officer,1.6,2519,35,100,Not in shortage
+Nutrition and dietetics,5,8,Health and welfare services manager,1.2,1342,54,49,Not in shortage
+Nutrition and dietetics,5,9,Sales and marketing manager,1.2,1311,66,18,Not in shortage
+Nutrition and dietetics,5,10,Sales representative,1.2,6113,98,58,Not in shortage
+Chiropractic and Chinese medicine,1,1,Chiropractor,49.8,2521,26,100,In shortage
+Chiropractic and Chinese medicine,1,2,Sales assistant,4.2,6211,78,100,Not rated
+Chiropractic and Chinese medicine,1,3,Complementary health therapist,3.5,2522,26,100,Not in shortage
+Chiropractic and Chinese medicine,1,4,General clerk,2.8,5311,95,41,Not in shortage
+Chiropractic and Chinese medicine,1,5,Physiotherapist,0.7,2525,43,100,In shortage
+Chiropractic and Chinese medicine,1,6,Chief executive or business owner,0.7,1111,46,26,Not in shortage
+Chiropractic and Chinese medicine,1,7,University tutor,0.7,2421,80,15,Not in shortage
+Chiropractic and Chinese medicine,5,1,Chiropractor,55.4,2521,26,100,In shortage
+Chiropractic and Chinese medicine,5,2,Complementary health therapist,4.2,2522,26,100,Not in shortage
+Chiropractic and Chinese medicine,5,3,Chief executive or business owner,2.1,1111,46,26,Not in shortage
+Chiropractic and Chinese medicine,5,4,General clerk,1.4,5311,95,41,Not in shortage
+Chiropractic and Chinese medicine,5,5,University tutor,1.4,2421,80,15,Not in shortage
+Chiropractic and Chinese medicine,5,6,Sales assistant,1.4,6211,78,100,Not rated
+Chiropractic and Chinese medicine,5,7,Physiotherapist,0.7,2525,43,100,In shortage
+Health science and public health,1,1,Registered nurse,10.1,2544,37,100,In shortage
+Health science and public health,1,2,General clerk,3.6,5311,95,41,Not in shortage
+Health science and public health,1,3,Health promotion officer,3.5,2519,35,100,Not in shortage
+Health science and public health,1,4,Program or project administrator,3.2,5111,75,0,Not in shortage
+Health science and public health,1,5,Sales assistant,3.2,6211,78,100,Not rated
+Health science and public health,1,6,Pharmacist,2.8,2515,60,87,In shortage
+Health science and public health,1,7,Occupational health and safety adviser,2.2,2513,39,85,Not in shortage
+Health science and public health,1,8,University lecturer,2.2,2421,80,15,Not in shortage
+Health science and public health,1,9,Audiologist,1.9,2527,29,100,In shortage
+Health science and public health,1,10,Health and welfare services manager,1.8,1342,54,49,Not in shortage
+Health science and public health,5,1,Registered nurse,9.4,2544,37,100,In shortage
+Health science and public health,5,2,Program or project administrator,4.6,5111,75,0,Not in shortage
+Health science and public health,5,3,Health promotion officer,3.1,2519,35,100,Not in shortage
+Health science and public health,5,4,General clerk,2.9,5311,95,41,Not in shortage
+Health science and public health,5,5,Occupational health and safety adviser,2.6,2513,39,85,Not in shortage
+Health science and public health,5,6,Pharmacist,2.5,2515,60,87,In shortage
+Health science and public health,5,7,University lecturer,2.5,2421,80,15,Not in shortage
+Health science and public health,5,8,Health and welfare services manager,2.2,1342,54,49,Not in shortage
+Health science and public health,5,9,Welfare support worker,2.1,4117,55,77,Not in shortage
+Health science and public health,5,10,Health information manager,1.9,2242,83,83,Not in shortage
+Medical science and biomedicine,1,1,Medical laboratory scientist,14.2,2346,44,55,Not in shortage
+Medical science and biomedicine,1,2,Medical laboratory technician,10.5,3112,34,70,Not in shortage
+Medical science and biomedicine,1,3,Life scientist,4.4,2345,61,46,Not in shortage
+Medical science and biomedicine,1,4,Sales assistant,4.0,6211,78,100,Not rated
+Medical science and biomedicine,1,5,Other medical practitioner,3.8,2539,36,100,In shortage
+Medical science and biomedicine,1,6,Hospital doctor (resident),3.8,2531,48,100,In shortage
+Medical science and biomedicine,1,7,General clerk,2.9,5311,95,41,Not in shortage
+Medical science and biomedicine,1,8,Other science professional,2.3,2349,43,59,Shortage in regions only
+Medical science and biomedicine,1,9,University lecturer or tutor,2.2,2421,80,15,Not in shortage
+Medical science and biomedicine,1,10,Science technician,2.1,3114,53,99,Not in shortage
+Medical science and biomedicine,5,1,Medical laboratory scientist,17.2,2346,44,55,Not in shortage
+Medical science and biomedicine,5,2,Medical laboratory technician,8.7,3112,34,71,Not in shortage
+Medical science and biomedicine,5,3,Life scientist,4.9,2345,61,46,Not in shortage
+Medical science and biomedicine,5,4,Hospital doctor (resident),4.6,2531,48,100,In shortage
+Medical science and biomedicine,5,5,Other medical practitioner,3.5,2539,36,100,In shortage
+Medical science and biomedicine,5,6,Other science professional,2.9,2349,44,58,Shortage in regions only
+Medical science and biomedicine,5,7,University lecturer or tutor,2.4,2421,80,15,Not in shortage
+Medical science and biomedicine,5,8,Radiographer or sonographer,2.1,2512,23,100,In shortage
+Medical science and biomedicine,5,9,Program or project administrator,2.1,5111,75,0,Not in shortage
+Medical science and biomedicine,5,10,General clerk,2.1,5311,95,41,Not in shortage
+Biology and biotechnology,1,1,Life scientist,8.9,2345,61,46,Not in shortage
+Biology and biotechnology,1,2,Environmental scientist,4.8,2343,53,26,Not in shortage
+Biology and biotechnology,1,3,Sales assistant,4.8,6211,78,100,Not rated
+Biology and biotechnology,1,4,University lecturer or tutor,3.8,2421,80,15,Not in shortage
+Biology and biotechnology,1,5,General clerk,3.4,5311,95,41,Not in shortage
+Biology and biotechnology,1,6,Medical laboratory scientist,3.2,2346,44,55,Not in shortage
+Biology and biotechnology,1,7,Medical laboratory technician,2.9,3112,33,70,Not in shortage
+Biology and biotechnology,1,8,Science technician,2.5,3114,53,99,Not in shortage
+Biology and biotechnology,1,9,Chemist,1.9,2342,66,64,Not in shortage
+Biology and biotechnology,1,10,Secondary school teacher,1.5,2414,59,85,In shortage
+Biology and biotechnology,5,1,Life scientist,9.5,2345,61,46,Not in shortage
+Biology and biotechnology,5,2,Environmental scientist,6.5,2343,53,28,Not in shortage
+Biology and biotechnology,5,3,Medical laboratory scientist,3.9,2346,44,55,Not in shortage
+Biology and biotechnology,5,4,University lecturer or tutor,3.4,2421,80,15,Not in shortage
+Biology and biotechnology,5,5,General clerk,2.9,5311,95,41,Not in shortage
+Biology and biotechnology,5,6,Program or project administrator,2.9,5111,75,0,Not in shortage
+Biology and biotechnology,5,7,Medical laboratory technician,2.7,3112,34,69,Not in shortage
+Biology and biotechnology,5,8,Science technician,2.0,3114,53,99,Not in shortage
+Biology and biotechnology,5,9,Chemist,1.9,2342,66,64,Not in shortage
+Biology and biotechnology,5,10,Sales assistant,1.8,6211,78,100,Not rated
+Chemistry and physics,1,1,Chemist,11.9,2342,67,64,Not in shortage
+Chemistry and physics,1,2,University tutor,10.9,2421,80,15,Not in shortage
+Chemistry and physics,1,3,Physicist,9.9,2349,67,0,Shortage in regions only
+Chemistry and physics,1,4,Chemistry technician,4.2,3114,53,99,Not in shortage
+Chemistry and physics,1,5,Life scientist,1.6,2345,61,46,Not in shortage
+Chemistry and physics,1,6,Medical laboratory scientist,1.6,2346,44,55,Not in shortage
+Chemistry and physics,1,7,Software programmer,1.0,2613,97,0,Not in shortage
+Chemistry and physics,1,8,Environmental research scientist,1.0,2343,54,22,Not in shortage
+Chemistry and physics,1,9,Chemical engineer,1.0,2331,42,24,Not in shortage
+Chemistry and physics,1,10,Other engineering professional,0.5,2339,55,46,Not in shortage
+Chemistry and physics,5,1,Chemist,11.3,2342,67,64,Not in shortage
+Chemistry and physics,5,2,Physicist,10.2,2349,67,0,Shortage in regions only
+Chemistry and physics,5,3,University lecturer or tutor,7.5,2421,80,15,Not in shortage
+Chemistry and physics,5,4,Chemistry technician,4.3,3114,53,99,Not in shortage
+Chemistry and physics,5,5,Software programmer,2.2,2613,97,0,Not in shortage
+Chemistry and physics,5,6,Medical laboratory scientist,2.2,2346,44,55,Not in shortage
+Chemistry and physics,5,7,Management consultant,1.1,2247,86,9,Not in shortage
+Chemistry and physics,5,8,Secondary school teacher,1.1,2414,59,85,In shortage
+Chemistry and physics,5,9,Environmental research scientist,1.1,2343,54,22,Not in shortage
+Chemistry and physics,5,10,Life scientist,1.1,2345,61,46,Not in shortage
+Forensic science,1,1,Chemistry technician,8.5,3114,53,99,Not in shortage
+Forensic science,1,2,Police officer,8.5,4413,35,100,Not in shortage
+Forensic science,1,3,Sales assistant,6.6,6211,78,100,Not rated
+Forensic science,1,4,Medical laboratory technician,4.7,3112,36,61,Not in shortage
+Forensic science,1,5,General clerk,2.8,5311,95,41,Not in shortage
+Forensic science,1,6,Chemist,2.8,2342,67,64,Not in shortage
+Forensic science,1,7,Medical laboratory scientist,2.8,2346,44,55,Not in shortage
+Forensic science,1,8,Life scientist,2.8,2345,61,46,Not in shortage
+Forensic science,1,9,Program or project administrator,1.9,5111,75,0,Not in shortage
+Forensic science,1,10,Other sales worker,1.9,6219,82,100,Not rated
+Forensic science,5,1,Police officer,13.0,4413,35,100,Not in shortage
+Forensic science,5,2,Chemistry technician,7.4,3114,53,99,Not in shortage
+Forensic science,5,3,Medical laboratory scientist,5.6,2346,44,55,Not in shortage
+Forensic science,5,4,Medical laboratory technician,3.7,3112,36,61,Not in shortage
+Forensic science,5,5,Chemist,3.7,2342,67,64,Not in shortage
+Forensic science,5,6,Program or project administrator,3.7,5111,75,0,Not in shortage
+Forensic science,5,7,General clerk,2.8,5311,95,41,Not in shortage
+Forensic science,5,8,Sales assistant,2.8,6211,78,100,Not rated
+Forensic science,5,9,Life scientist,2.8,2345,61,46,Not in shortage
+Forensic science,5,10,Office manager,0.9,5121,64,78,Not in shortage
+Science (general),1,1,Sales assistant,4.8,6211,78,100,Not rated
+Science (general),1,2,Environmental scientist,4.5,2343,53,30,Not in shortage
+Science (general),1,3,General clerk,4.2,5311,95,41,Not in shortage
+Science (general),1,4,Geologist,4.1,2344,53,77,In shortage
+Science (general),1,5,Science technician,3.6,3114,53,99,Not in shortage
+Science (general),1,6,Life scientist,2.9,2345,61,46,Not in shortage
+Science (general),1,7,University tutor,2.7,2421,80,15,Not in shortage
+Science (general),1,8,Secondary school teacher,2.6,2414,59,85,In shortage
+Science (general),1,9,Chemist,2.4,2342,65,65,Not in shortage
+Science (general),1,10,Software programmer,2.2,2613,97,0,Not in shortage
+Science (general),5,1,Environmental scientist,5.6,2343,53,31,Not in shortage
+Science (general),5,2,Geologist,4.2,2344,53,77,In shortage
+Science (general),5,3,Program or project administrator,3.5,5111,75,0,Not in shortage
+Science (general),5,4,Science technician,3.4,3114,53,99,Not in shortage
+Science (general),5,5,Life scientist,3.3,2345,61,46,Not in shortage
+Science (general),5,6,Secondary school teacher,3.1,2414,59,85,In shortage
+Science (general),5,7,General clerk,3.1,5311,95,41,Not in shortage
+Science (general),5,8,Software programmer,3.0,2613,97,0,Not in shortage
+Science (general),5,9,Chemist,2.5,2342,65,65,Not in shortage
+Science (general),5,10,University lecturer or tutor,2.4,2421,80,15,Not in shortage
+Mathematics and statistics,1,1,Statistician,10.0,2241,96,0,Not in shortage
+Mathematics and statistics,1,2,University tutor,8.5,2421,80,15,Not in shortage
+Mathematics and statistics,1,3,Secondary school teacher,7.0,2414,59,85,In shortage
+Mathematics and statistics,1,4,Management consultant,5.5,2247,86,9,Not in shortage
+Mathematics and statistics,1,5,Accountant,4.5,2211,85,15,Not in shortage
+Mathematics and statistics,1,6,Software programmer,4.0,2613,97,0,Not in shortage
+Mathematics and statistics,1,7,Corporate treasurer,2.5,2212,75,15,In shortage
+Mathematics and statistics,1,8,Bank worker,1.5,5521,74,83,Not in shortage
+Mathematics and statistics,1,9,IT business analyst,1.5,2611,91,15,Not in shortage
+Mathematics and statistics,1,10,Accounts clerk,1.0,5511,92,0,Not in shortage
+Mathematics and statistics,5,1,Statistician,11.0,2241,95,0,Not in shortage
+Mathematics and statistics,5,2,Secondary school teacher,6.8,2414,59,85,In shortage
+Mathematics and statistics,5,3,University lecturer or tutor,6.3,2421,80,15,Not in shortage
+Mathematics and statistics,5,4,Management consultant,5.7,2247,86,9,Not in shortage
+Mathematics and statistics,5,5,Accountant,5.2,2211,85,15,Not in shortage
+Mathematics and statistics,5,6,Software programmer,4.7,2613,97,0,Not in shortage
+Mathematics and statistics,5,7,Corporate treasurer,2.6,2212,75,15,In shortage
+Mathematics and statistics,5,8,IT business analyst,2.1,2611,91,15,Not in shortage
+Mathematics and statistics,5,9,Bank worker,1.6,5521,74,83,Not in shortage
+Mathematics and statistics,5,10,Market research analyst,1.0,2251,98,0,Not in shortage
+Environmental science and sustainability,1,1,Environmental scientist,24.5,2343,53,29,Not in shortage
+Environmental science and sustainability,1,2,General clerk,4.6,5311,95,41,Not in shortage
+Environmental science and sustainability,1,3,Sales assistant,3.7,6211,78,100,Not rated
+Environmental science and sustainability,1,4,Program or project administrator,3.1,5111,75,0,Not in shortage
+Environmental science and sustainability,1,5,Urban and regional planner,2.5,2326,74,15,Not in shortage
+Environmental science and sustainability,1,6,Life scientist,1.6,2345,61,46,Not in shortage
+Environmental science and sustainability,1,7,Waiter,1.5,4315,43,100,Not in shortage
+Environmental science and sustainability,1,8,Environmental manager,1.5,1399,53,37,Not in shortage
+Environmental science and sustainability,1,9,University lecturer or tutor,1.3,2421,80,15,Not in shortage
+Environmental science and sustainability,1,10,Office manager,1.2,5121,64,78,Not in shortage
+Environmental science and sustainability,5,1,Environmental scientist,25.7,2343,52,31,Not in shortage
+Environmental science and sustainability,5,2,Program or project administrator,5.4,5111,75,0,Not in shortage
+Environmental science and sustainability,5,3,General clerk,3.6,5311,95,41,Not in shortage
+Environmental science and sustainability,5,4,Urban and regional planner,2.9,2326,74,15,Not in shortage
+Environmental science and sustainability,5,5,Environmental manager,2.5,1399,53,37,Not in shortage
+Environmental science and sustainability,5,6,Policy analyst,1.8,2244,89,0,Not in shortage
+Environmental science and sustainability,5,7,Life scientist,1.6,2345,61,46,Not in shortage
+Environmental science and sustainability,5,8,Sales assistant,1.6,6211,78,100,Not rated
+Environmental science and sustainability,5,9,Corporate general manager,1.4,1112,47,39,Not in shortage
+Environmental science and sustainability,5,10,Policy and planning manager,1.2,1324,55,43,Not in shortage
+Agriculture,1,1,Agricultural scientist,25.3,2341,54,72,In shortage
+Agriculture,1,2,Bank worker,3.9,5521,74,83,Not in shortage
+Agriculture,1,3,Agricultural technician,2.8,3111,46,65,In shortage
+Agriculture,1,4,Wine maker,2.2,2342,57,71,Not in shortage
+Agriculture,1,5,Environmental consultant,1.7,2343,54,22,Not in shortage
+Agriculture,1,6,General clerk,1.7,5311,95,41,Not in shortage
+Agriculture,1,7,Mixed crop and livestock farm worker,1.7,8416,17,100,Not rated
+Agriculture,1,8,"Other farm, forestry and garden worker",1.7,8419,9,49,Not rated
+Agriculture,1,9,Sales representative,1.1,6113,98,58,Not in shortage
+Agriculture,1,10,Sales assistant,1.1,6211,78,100,Not rated
+Agriculture,5,1,Agricultural scientist,25.3,2341,54,72,In shortage
+Agriculture,5,2,Agricultural technician,2.9,3111,46,65,In shortage
+Agriculture,5,3,Bank worker,2.3,5521,74,83,Not in shortage
+Agriculture,5,4,Sales representative,1.7,6113,98,58,Not in shortage
+Agriculture,5,5,Environmental consultant,1.7,2343,54,22,Not in shortage
+Agriculture,5,6,General clerk,1.7,5311,95,41,Not in shortage
+Agriculture,5,7,Wine maker,1.7,2342,57,71,Not in shortage
+Agriculture,5,8,Sales and marketing manager,1.1,1311,66,18,Not in shortage
+Agriculture,5,9,Farm machinery operator,1.1,7211,11,100,Not rated
+Agriculture,5,10,Program or project administrator,0.6,5111,75,0,Not in shortage
+Animal and veterinary bioscience,1,1,Environmental scientist,12.1,2343,52,36,Not in shortage
+Animal and veterinary bioscience,1,2,Animal attendant or trainer,5.8,3611,19,100,Not in shortage
+Animal and veterinary bioscience,1,3,Sales assistant,5.4,6211,78,100,Not rated
+Animal and veterinary bioscience,1,4,General clerk,4.0,5311,95,41,Not in shortage
+Animal and veterinary bioscience,1,5,Veterinary nurse,2.7,3613,22,100,Not in shortage
+Animal and veterinary bioscience,1,6,Zoologist,2.7,2345,61,46,Not in shortage
+Animal and veterinary bioscience,1,7,Program or project administrator,1.3,5111,75,0,Not in shortage
+Animal and veterinary bioscience,1,8,Environmental manager,0.9,1399,53,37,Not in shortage
+Animal and veterinary bioscience,1,9,Agricultural scientist,0.4,2341,54,72,In shortage
+Animal and veterinary bioscience,1,10,Office manager,0.4,5121,64,78,Not in shortage
+Animal and veterinary bioscience,5,1,Environmental scientist,14.4,2343,52,37,Not in shortage
+Animal and veterinary bioscience,5,2,Animal attendant or trainer,6.0,3611,19,100,Not in shortage
+Animal and veterinary bioscience,5,3,Veterinary nurse,4.2,3613,22,100,Not in shortage
+Animal and veterinary bioscience,5,4,Sales assistant,3.2,6211,78,100,Not rated
+Animal and veterinary bioscience,5,5,Program or project administrator,3.2,5111,75,0,Not in shortage
+Animal and veterinary bioscience,5,6,General clerk,2.8,5311,95,41,Not in shortage
+Animal and veterinary bioscience,5,7,Zoologist,2.3,2345,61,46,Not in shortage
+Animal and veterinary bioscience,5,8,Environmental manager,0.9,1399,53,37,Not in shortage
+Animal and veterinary bioscience,5,9,Agricultural scientist,0.5,2341,54,72,In shortage
+Animal and veterinary bioscience,5,10,Office manager,0.5,5121,64,78,Not in shortage
+Food science,1,1,Food technologist,19.2,2342,58,70,Not in shortage
+Food science,1,2,Chemistry technician,5.4,3114,53,99,Not in shortage
+Food science,1,3,Quality assurance manager,4.6,1399,46,47,Not in shortage
+Food science,1,4,Sales assistant,4.6,6211,78,100,Not rated
+Food science,1,5,General clerk,3.1,5311,95,41,Not in shortage
+Food science,1,6,Business process analyst,2.3,2247,86,9,Not in shortage
+Food science,1,7,Brewery worker,2.3,8311,6,99,Not rated
+Food science,1,8,University tutor,2.3,2421,80,15,Not in shortage
+Food science,1,9,Medical laboratory scientist,1.5,2346,44,55,Not in shortage
+Food science,1,10,Corporate general manager,1.5,1112,47,39,Not in shortage
+Food science,5,1,Food technologist,21.3,2342,58,70,Not in shortage
+Food science,5,2,Quality assurance manager,7.1,1399,46,47,Not in shortage
+Food science,5,3,Chemistry technician,4.7,3114,53,99,Not in shortage
+Food science,5,4,Business process analyst,2.4,2247,86,9,Not in shortage
+Food science,5,5,University tutor,2.4,2421,80,15,Not in shortage
+Food science,5,6,General clerk,2.4,5311,95,41,Not in shortage
+Food science,5,7,Medical laboratory scientist,1.6,2346,44,55,Not in shortage
+Food science,5,8,Brewery worker,1.6,8311,6,99,Not rated
+Food science,5,9,Corporate general manager,1.6,1112,47,39,Not in shortage
+Food science,5,10,Sales assistant,1.6,6211,78,100,Not rated
+Data science and analytics,1,1,Software programmer,24.2,2613,97,0,Not in shortage
+Data science and analytics,1,2,IT business analyst,7.9,2611,91,15,Not in shortage
+Data science and analytics,1,3,IT customer support officer,5.6,3131,88,38,Not in shortage
+Data science and analytics,1,4,Management consultant,3.7,2247,86,9,Not in shortage
+Data science and analytics,1,5,IT manager,3.7,1351,62,0,Not in shortage
+Data science and analytics,1,6,IT support engineer,3.3,2632,93,10,Not in shortage
+Data science and analytics,1,7,Computer network professional,3.1,2631,84,22,Not in shortage
+Data science and analytics,1,8,"Database, systems or security specialist",2.8,2621,88,0,Not in shortage
+Data science and analytics,1,9,Electronic equipment trades worker,2.7,3423,50,93,Not rated
+Data science and analytics,1,10,Web developer,2.6,2612,89,0,Not in shortage
+Data science and analytics,5,1,Software programmer,27.5,2613,97,0,Not in shortage
+Data science and analytics,5,2,IT business analyst,8.1,2611,91,15,Not in shortage
+Data science and analytics,5,3,IT manager,5.3,1351,62,0,Not in shortage
+Data science and analytics,5,4,IT customer support officer,4.3,3131,88,38,Not in shortage
+Data science and analytics,5,5,Management consultant,3.7,2247,86,9,Not in shortage
+Data science and analytics,5,6,IT support engineer,3.7,2632,93,10,Not in shortage
+Data science and analytics,5,7,"Database, systems or security specialist",3.6,2621,88,0,Not in shortage
+Data science and analytics,5,8,Computer network professional,3.5,2631,84,22,Not in shortage
+Data science and analytics,5,9,Web developer,2.4,2612,89,0,Not in shortage
+Data science and analytics,5,10,Electronic equipment trades worker,2.1,3423,50,93,Not rated
+"Computer science, software and AI",1,1,Software programmer,37.8,2613,97,0,Not in shortage
+"Computer science, software and AI",1,2,IT business analyst,4.1,2611,91,15,Not in shortage
+"Computer science, software and AI",1,3,IT customer support officer,3.8,3131,88,38,Not in shortage
+"Computer science, software and AI",1,4,Web developer,3.6,2612,89,0,Not in shortage
+"Computer science, software and AI",1,5,Computer network and systems engineer,3.5,2631,84,22,Not in shortage
+"Computer science, software and AI",1,6,"Database, systems or security specialist",2.8,2621,88,0,Not in shortage
+"Computer science, software and AI",1,7,Electronic equipment trades worker,2.6,3423,50,93,Not rated
+"Computer science, software and AI",1,8,IT manager,2.3,1351,62,0,Not in shortage
+"Computer science, software and AI",1,9,IT support engineer,2.3,2632,93,10,Not in shortage
+"Computer science, software and AI",1,10,University lecturer or tutor,2.1,2421,80,15,Not in shortage
+"Computer science, software and AI",5,1,Software programmer,42.5,2613,97,0,Not in shortage
+"Computer science, software and AI",5,2,IT business analyst,4.1,2611,91,15,Not in shortage
+"Computer science, software and AI",5,3,Computer network and systems engineer,3.9,2631,84,22,Not in shortage
+"Computer science, software and AI",5,4,Web developer,3.6,2612,89,0,Not in shortage
+"Computer science, software and AI",5,5,"Database, systems or security specialist",3.2,2621,88,0,Not in shortage
+"Computer science, software and AI",5,6,IT manager,3.2,1351,62,0,Not in shortage
+"Computer science, software and AI",5,7,IT customer support officer,3.2,3131,88,38,Not in shortage
+"Computer science, software and AI",5,8,IT support engineer,2.5,2632,93,10,Not in shortage
+"Computer science, software and AI",5,9,University lecturer or tutor,1.7,2421,80,15,Not in shortage
+"Computer science, software and AI",5,10,Electronic equipment trades worker,1.7,3423,50,93,Not rated
+Information technology and systems,1,1,Software programmer,15.8,2613,97,0,Not in shortage
+Information technology and systems,1,2,IT business analyst,9.1,2611,91,15,Not in shortage
+Information technology and systems,1,3,IT customer support officer,6.4,3131,88,38,Not in shortage
+Information technology and systems,1,4,IT manager,4.3,1351,62,0,Not in shortage
+Information technology and systems,1,5,Management consultant,4.1,2247,86,9,Not in shortage
+Information technology and systems,1,6,Systems administrator,3.6,2621,88,0,Not in shortage
+Information technology and systems,1,7,IT support engineer,3.6,2632,93,10,Not in shortage
+Information technology and systems,1,8,Computer network professional,3.6,2631,84,22,Not in shortage
+Information technology and systems,1,9,Electronic equipment trades worker,3.1,3423,50,93,Not rated
+Information technology and systems,1,10,General clerk,2.6,5311,95,41,Not in shortage
+Information technology and systems,5,1,Software programmer,18.3,2613,97,0,Not in shortage
+Information technology and systems,5,2,IT business analyst,9.5,2611,91,15,Not in shortage
+Information technology and systems,5,3,IT manager,6.0,1351,62,0,Not in shortage
+Information technology and systems,5,4,IT customer support officer,5.0,3131,88,38,Not in shortage
+Information technology and systems,5,5,"Database, systems or security specialist",4.7,2621,88,0,Not in shortage
+Information technology and systems,5,6,Computer network professional,4.2,2631,84,22,Not in shortage
+Information technology and systems,5,7,Management consultant,4.1,2247,86,9,Not in shortage
+Information technology and systems,5,8,IT support engineer,3.8,2632,93,10,Not in shortage
+Information technology and systems,5,9,Electronic equipment trades worker,2.6,3423,50,93,Not rated
+Information technology and systems,5,10,Program or project administrator,2.3,5111,75,0,Not in shortage
+Cyber security,1,1,Software programmer,26.3,2613,97,0,Not in shortage
+Cyber security,1,2,IT business analyst,6.0,2611,91,15,Not in shortage
+Cyber security,1,3,IT customer support officer,5.8,3131,88,38,Not in shortage
+Cyber security,1,4,Computer network professional,4.5,2631,84,22,Not in shortage
+Cyber security,1,5,"Database, systems or security specialist",4.0,2621,88,0,Not in shortage
+Cyber security,1,6,IT manager,3.3,1351,62,0,Not in shortage
+Cyber security,1,7,IT support engineer,3.3,2632,93,10,Not in shortage
+Cyber security,1,8,Electronic equipment trades worker,3.2,3423,50,93,Not rated
+Cyber security,1,9,Web developer,3.2,2612,89,0,Not in shortage
+Cyber security,1,10,University lecturer or tutor,2.3,2421,80,15,Not in shortage
+Cyber security,5,1,Software programmer,30.2,2613,97,0,Not in shortage
+Cyber security,5,2,IT business analyst,6.3,2611,91,15,Not in shortage
+Cyber security,5,3,"Database, systems or security specialist",4.9,2621,88,0,Not in shortage
+Cyber security,5,4,Computer network professional,4.9,2631,84,22,Not in shortage
+Cyber security,5,5,IT customer support officer,4.7,3131,88,38,Not in shortage
+Cyber security,5,6,IT manager,4.6,1351,62,0,Not in shortage
+Cyber security,5,7,IT support engineer,3.4,2632,93,10,Not in shortage
+Cyber security,5,8,Web developer,2.8,2612,89,0,Not in shortage
+Cyber security,5,9,Electronic equipment trades worker,2.5,3423,50,93,Not rated
+Cyber security,5,10,Management consultant,2.5,2247,86,9,Not in shortage
+Games development,1,1,Software programmer,36.4,2613,97,0,Not in shortage
+Games development,1,2,IT customer support officer,4.2,3131,88,38,Not in shortage
+Games development,1,3,IT business analyst,4.0,2611,91,15,Not in shortage
+Games development,1,4,Web developer,3.9,2612,89,0,Not in shortage
+Games development,1,5,"Database, systems or security specialist",3.0,2621,88,0,Not in shortage
+Games development,1,6,Electronic equipment trades worker,2.7,3423,50,93,Not rated
+Games development,1,7,Computer network professional,2.5,2631,84,22,Not in shortage
+Games development,1,8,Sales assistant,2.5,6211,78,100,Not rated
+Games development,1,9,IT support engineer,2.4,2632,93,10,Not in shortage
+Games development,1,10,University lecturer or tutor,2.2,2421,80,15,Not in shortage
+Games development,5,1,Software programmer,41.0,2613,97,0,Not in shortage
+Games development,5,2,IT business analyst,4.1,2611,91,15,Not in shortage
+Games development,5,3,Web developer,3.8,2612,89,0,Not in shortage
+Games development,5,4,"Database, systems or security specialist",3.6,2621,88,0,Not in shortage
+Games development,5,5,IT customer support officer,3.3,3131,88,38,Not in shortage
+Games development,5,6,IT manager,2.9,1351,62,0,Not in shortage
+Games development,5,7,Computer network professional,2.7,2631,84,22,Not in shortage
+Games development,5,8,IT support engineer,2.6,2632,93,10,Not in shortage
+Games development,5,9,University lecturer or tutor,1.7,2421,80,15,Not in shortage
+Games development,5,10,Electronic equipment trades worker,1.7,3423,50,93,Not rated
+Civil engineering,1,1,Civil engineer,59.5,2332,49,32,In shortage
+Civil engineering,1,2,Other engineering professional,3.3,2339,55,48,Not in shortage
+Civil engineering,1,3,Construction project manager,2.4,1331,50,93,Shortage in regions only
+Civil engineering,1,4,Civil engineering draftsperson,2.1,3122,57,16,In shortage
+Civil engineering,1,5,Program or project administrator,1.7,5111,75,0,Not in shortage
+Civil engineering,1,6,Mechanical engineer,1.1,2335,61,44,In shortage
+Civil engineering,1,7,Sales assistant,1.0,6211,78,100,Not rated
+Civil engineering,1,8,Mining engineer,1.0,2336,46,39,In shortage
+Civil engineering,1,9,University lecturer or tutor,1.0,2421,80,15,Not in shortage
+Civil engineering,1,10,General clerk,0.9,5311,95,41,Not in shortage
+Civil engineering,5,1,Civil engineer,60.3,2332,49,32,In shortage
+Civil engineering,5,2,Construction project manager,5.2,1331,50,93,Shortage in regions only
+Civil engineering,5,3,Other engineering professional,3.2,2339,55,48,Not in shortage
+Civil engineering,5,4,Program or project administrator,2.5,5111,75,0,Not in shortage
+Civil engineering,5,5,Engineering manager,1.6,1332,56,29,Not in shortage
+Civil engineering,5,6,Civil engineering draftsperson,1.5,3122,57,16,In shortage
+Civil engineering,5,7,Mechanical engineer,1.3,2335,61,44,In shortage
+Civil engineering,5,8,Building or surveying technician,0.8,3121,61,35,Not in shortage
+Civil engineering,5,9,Mining engineer,0.8,2336,46,39,In shortage
+Civil engineering,5,10,University lecturer,0.8,2421,80,15,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",1,1,Mechanical engineer,42.1,2335,61,44,In shortage
+"Mechanical, mechatronic and aerospace engineering",1,2,Other engineering professional,11.5,2339,56,40,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",1,3,University tutor,2.0,2421,80,15,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",1,4,Civil engineering professional,1.7,2332,49,32,In shortage
+"Mechanical, mechatronic and aerospace engineering",1,5,Defence force officer,1.7,1391,57,61,Not rated
+"Mechanical, mechatronic and aerospace engineering",1,6,Software engineer,1.4,2613,97,0,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",1,7,General clerk,1.4,5311,95,41,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",1,8,Mechanical engineering draftsperson or technician,1.2,3125,54,36,In shortage
+"Mechanical, mechatronic and aerospace engineering",1,9,Management consultant,1.2,2247,86,9,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",1,10,Sales assistant,1.1,6211,78,100,Not rated
+"Mechanical, mechatronic and aerospace engineering",5,1,Mechanical engineer,42.2,2335,61,44,In shortage
+"Mechanical, mechatronic and aerospace engineering",5,2,Other engineering professional,12.3,2339,55,40,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",5,3,Software engineer,2.4,2613,97,0,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",5,4,Civil engineering professional,1.8,2332,49,32,In shortage
+"Mechanical, mechatronic and aerospace engineering",5,5,Program or project administrator,1.8,5111,75,0,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",5,6,Management consultant,1.6,2247,86,9,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",5,7,Engineering manager,1.6,1332,56,29,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",5,8,University lecturer or tutor,1.5,2421,80,15,Not in shortage
+"Mechanical, mechatronic and aerospace engineering",5,9,Defence force officer,1.5,1391,57,61,Not rated
+"Mechanical, mechatronic and aerospace engineering",5,10,Electrical engineer,1.1,2333,42,45,In shortage
+Electrical and electronic engineering,1,1,Electrical engineer,38.2,2333,42,45,In shortage
+Electrical and electronic engineering,1,2,Software engineer,5.9,2613,97,0,Not in shortage
+Electrical and electronic engineering,1,3,Electronics engineer,5.1,2334,70,36,In shortage
+Electrical and electronic engineering,1,4,Other engineering professional,3.5,2339,56,41,Not in shortage
+Electrical and electronic engineering,1,5,University lecturer or tutor,3.2,2421,80,15,Not in shortage
+Electrical and electronic engineering,1,6,Telecommunications engineer,2.7,2633,71,13,Not in shortage
+Electrical and electronic engineering,1,7,Computer network and systems engineer,1.9,2631,84,22,Not in shortage
+Electrical and electronic engineering,1,8,Mechanical engineer,1.3,2335,61,44,In shortage
+Electrical and electronic engineering,1,9,Defence force officer,1.1,1391,57,61,Not rated
+Electrical and electronic engineering,1,10,Electronic engineering technician,0.8,3124,63,26,In shortage
+Electrical and electronic engineering,5,1,Electrical engineer,37.5,2333,42,45,In shortage
+Electrical and electronic engineering,5,2,Software engineer,7.7,2613,97,0,Not in shortage
+Electrical and electronic engineering,5,3,Electronics engineer,5.0,2334,70,36,In shortage
+Electrical and electronic engineering,5,4,Other engineering professional,4.4,2339,56,41,Not in shortage
+Electrical and electronic engineering,5,5,Telecommunications engineering professional,3.0,2633,71,13,Not in shortage
+Electrical and electronic engineering,5,6,University lecturer or tutor,2.8,2421,80,15,Not in shortage
+Electrical and electronic engineering,5,7,Computer network and systems engineer,2.2,2631,84,22,Not in shortage
+Electrical and electronic engineering,5,8,Mechanical engineer,1.1,2335,61,44,In shortage
+Electrical and electronic engineering,5,9,Defence force officer,1.1,1391,57,61,Not rated
+Electrical and electronic engineering,5,10,Electronic engineering technician,0.8,3124,63,26,In shortage
+Chemical and materials engineering,1,1,Chemical engineer,28.1,2331,42,24,Not in shortage
+Chemical and materials engineering,1,2,Petroleum engineer,6.3,2336,44,20,In shortage
+Chemical and materials engineering,1,3,Mechanical engineer,5.7,2335,61,48,In shortage
+Chemical and materials engineering,1,4,Civil engineer,4.5,2332,49,32,In shortage
+Chemical and materials engineering,1,5,Other engineering professional,4.2,2339,56,46,Not in shortage
+Chemical and materials engineering,1,6,University lecturer or tutor,4.2,2421,80,15,Not in shortage
+Chemical and materials engineering,1,7,Metallurgist,2.7,2349,42,7,Shortage in regions only
+Chemical and materials engineering,1,8,Chemist,2.7,2342,67,64,Not in shortage
+Chemical and materials engineering,1,9,Electrical engineer,1.8,2333,42,45,In shortage
+Chemical and materials engineering,1,10,Management consultant,1.5,2247,86,9,Not in shortage
+Chemical and materials engineering,5,1,Chemical engineer,27.2,2331,42,24,Not in shortage
+Chemical and materials engineering,5,2,Petroleum engineer,6.3,2336,44,20,In shortage
+Chemical and materials engineering,5,3,Mechanical engineer,6.3,2335,61,48,In shortage
+Chemical and materials engineering,5,4,Civil engineer,5.7,2332,49,32,In shortage
+Chemical and materials engineering,5,5,Other engineering professional,5.4,2339,56,46,Not in shortage
+Chemical and materials engineering,5,6,University lecturer,2.8,2421,80,15,Not in shortage
+Chemical and materials engineering,5,7,Metallurgist,2.5,2349,42,7,Shortage in regions only
+Chemical and materials engineering,5,8,Chemist,2.2,2342,67,64,Not in shortage
+Chemical and materials engineering,5,9,Software engineer,1.9,2613,97,0,Not in shortage
+Chemical and materials engineering,5,10,Electrical engineer,1.6,2333,42,45,In shortage
+Biomedical engineering,1,1,Biomedical engineer,28.6,2339,62,34,Not in shortage
+Biomedical engineering,5,1,Biomedical engineer,25.8,2339,62,34,Not in shortage
+Environmental and renewable energy engineering,1,1,Environmental engineer,39.1,2339,57,55,Not in shortage
+Environmental and renewable energy engineering,1,2,Civil engineer,13.5,2332,49,32,In shortage
+Environmental and renewable energy engineering,1,3,Environmental consultant,9.0,2343,54,22,Not in shortage
+Environmental and renewable energy engineering,5,1,Environmental engineer,38.4,2339,57,55,Not in shortage
+Environmental and renewable energy engineering,5,2,Civil engineer,14.4,2332,49,32,In shortage
+Environmental and renewable energy engineering,5,3,Environmental consultant,8.0,2343,54,22,Not in shortage
+Mining and geoenergy engineering,1,1,Mining engineer,51.0,2336,45,38,In shortage
+Mining and geoenergy engineering,1,2,Geotechnical engineer,4.1,2332,49,32,In shortage
+Mining and geoenergy engineering,1,3,Miner,4.1,7122,10,79,Not rated
+Mining and geoenergy engineering,1,4,Surveyor,2.9,2322,53,89,In shortage
+Mining and geoenergy engineering,1,5,Mechanical engineer,2.3,2335,61,44,In shortage
+Mining and geoenergy engineering,1,6,Other engineering professional,2.3,2339,55,46,Not in shortage
+Mining and geoenergy engineering,1,7,Geologist,1.8,2344,53,77,In shortage
+Mining and geoenergy engineering,1,8,Chemical engineer,1.2,2331,42,24,Not in shortage
+Mining and geoenergy engineering,1,9,Engineering manager,1.2,1332,56,29,Not in shortage
+Mining and geoenergy engineering,1,10,Mine deputy,1.2,3129,52,59,Not in shortage
+Mining and geoenergy engineering,5,1,Mining engineer,50.9,2336,45,38,In shortage
+Mining and geoenergy engineering,5,2,Civil engineering professional,4.8,2332,49,32,In shortage
+Mining and geoenergy engineering,5,3,Surveyor,3.0,2322,53,89,In shortage
+Mining and geoenergy engineering,5,4,Miner,3.0,7122,10,79,Not rated
+Mining and geoenergy engineering,5,5,Mechanical engineer,2.4,2335,61,44,In shortage
+Mining and geoenergy engineering,5,6,Geologist,1.8,2344,53,77,In shortage
+Mining and geoenergy engineering,5,7,Other engineering professional,1.8,2339,55,46,Not in shortage
+Mining and geoenergy engineering,5,8,Mine deputy,1.8,3129,52,59,Not in shortage
+Mining and geoenergy engineering,5,9,Corporate general manager,1.2,1112,47,39,Not in shortage
+Mining and geoenergy engineering,5,10,Chemical engineer,1.2,2331,42,24,Not in shortage
+Surveying,1,1,Surveyor,54.4,2322,54,84,In shortage
+Surveying,1,2,Surveyor's assistant,7.5,8219,9,100,Not rated
+Surveying,1,3,Surveying or spatial science technician,5.3,3121,61,47,Not in shortage
+Surveying,5,1,Surveyor,58.2,2322,54,84,In shortage
+Surveying,5,2,Surveying or spatial science technician,5.5,3121,61,47,Not in shortage
+Surveying,5,3,Surveyor's assistant,2.2,8219,9,100,Not rated
+Engineering (flexible or general),1,1,Civil engineer,22.3,2332,49,32,In shortage
+Engineering (flexible or general),1,2,Mechanical engineer,13.6,2335,61,45,In shortage
+Engineering (flexible or general),1,3,Electrical engineer,7.5,2333,42,45,In shortage
+Engineering (flexible or general),1,4,Other engineering professional,5.9,2339,55,51,Not in shortage
+Engineering (flexible or general),1,5,Chemical engineer,2.7,2331,42,25,Not in shortage
+Engineering (flexible or general),1,6,Software engineer,2.5,2613,97,0,Not in shortage
+Engineering (flexible or general),1,7,Mining engineer,2.2,2336,45,29,In shortage
+Engineering (flexible or general),1,8,Surveyor,1.9,2322,54,86,In shortage
+Engineering (flexible or general),1,9,Civil engineering draftsperson or technician,1.6,3122,57,16,In shortage
+Engineering (flexible or general),1,10,Construction project manager,1.3,1331,50,93,Shortage in regions only
+Engineering (flexible or general),5,1,Civil engineer,22.7,2332,49,32,In shortage
+Engineering (flexible or general),5,2,Mechanical engineer,13.6,2335,61,45,In shortage
+Engineering (flexible or general),5,3,Electrical engineer,7.3,2333,42,45,In shortage
+Engineering (flexible or general),5,4,Other engineering professional,6.1,2339,55,50,Not in shortage
+Engineering (flexible or general),5,5,Software engineer,3.3,2613,97,0,Not in shortage
+Engineering (flexible or general),5,6,Chemical engineer,2.7,2331,42,25,Not in shortage
+Engineering (flexible or general),5,7,Construction project manager,2.4,1331,50,93,Shortage in regions only
+Engineering (flexible or general),5,8,Mining engineer,2.3,2336,45,30,In shortage
+Engineering (flexible or general),5,9,Program or project administrator,2.2,5111,75,0,Not in shortage
+Engineering (flexible or general),5,10,Engineering manager,2.0,1332,56,29,Not in shortage
+Aviation,1,1,Aeroplane pilot,31.9,2311,34,77,In shortage
+Aviation,1,2,Airline ground crew,4.3,7219,9,100,Not rated
+Aviation,1,3,Sales assistant,3.2,6211,78,100,Not rated
+Aviation,1,4,General clerk,2.1,5311,95,41,Not in shortage
+Aviation,1,5,Ticket seller,2.1,6394,88,69,Not rated
+Aviation,1,6,Management consultant,2.1,2247,86,9,Not in shortage
+Aviation,1,7,Corporate general manager,1.1,1112,47,39,Not in shortage
+Aviation,5,1,Aeroplane pilot,39.8,2311,34,76,In shortage
+Aviation,5,2,Airline ground crew,4.5,7219,9,100,Not rated
+Aviation,5,3,Ticket seller,2.3,6394,88,69,Not rated
+Aviation,5,4,Management consultant,2.3,2247,86,9,Not in shortage
+Aviation,5,5,General clerk,1.1,5311,95,41,Not in shortage
+Aviation,5,6,Sales assistant,1.1,6211,78,100,Not rated
+Aviation,5,7,Corporate general manager,1.1,1112,47,39,Not in shortage
+Construction management,1,1,Construction project manager,36.1,1331,50,93,Shortage in regions only
+Construction management,1,2,Contract administrator,14.6,5111,75,0,Not in shortage
+Construction management,1,3,Building or surveying technician,10.8,3121,60,45,Not in shortage
+Construction management,1,4,Quantity surveyor,8.2,2332,55,11,In shortage
+Construction management,1,5,Builder's labourer,3.2,8211,6,100,Not rated
+Construction management,1,6,General clerk,1.6,5311,95,41,Not in shortage
+Construction management,1,7,Carpenter or joiner,1.3,3312,3,100,In shortage
+Construction management,1,8,Corporate general manager,1.3,1112,47,39,Not in shortage
+Construction management,1,9,Other engineering professional,1.3,2339,55,46,Not in shortage
+Construction management,1,10,Mechanical engineer,1.3,2335,61,44,In shortage
+Construction management,5,1,Construction project manager,44.4,1331,50,93,Shortage in regions only
+Construction management,5,2,Contract administrator,12.6,5111,75,0,Not in shortage
+Construction management,5,3,Building or surveying technician,9.3,3121,60,43,Not in shortage
+Construction management,5,4,Quantity surveyor,7.0,2332,55,11,In shortage
+Construction management,5,5,Builder's labourer,1.7,8211,6,100,Not rated
+Construction management,5,6,Corporate general manager,1.7,1112,47,39,Not in shortage
+Construction management,5,7,Carpenter or joiner,1.3,3312,3,100,In shortage
+Construction management,5,8,Mechanical engineer,1.3,2335,61,44,In shortage
+Construction management,5,9,Chief executive or business owner,1.0,1111,46,26,Not in shortage
+Construction management,5,10,General clerk,0.7,5311,95,41,Not in shortage
+Architecture,1,1,Architect,31.1,2321,62,15,Not in shortage
+Architecture,1,2,Architectural draftsperson,16.4,3121,62,9,Not in shortage
+Architecture,1,3,Sales assistant,3.8,6211,78,100,Not rated
+Architecture,1,4,General clerk,2.5,5311,95,41,Not in shortage
+Architecture,1,5,Interior designer,2.2,2325,55,58,Not in shortage
+Architecture,1,6,"Graphic or web designer, or illustrator",2.1,2324,83,0,Not in shortage
+Architecture,1,7,Industrial designer,1.9,2323,60,18,Not in shortage
+Architecture,1,8,Construction project manager,1.9,1331,50,93,Shortage in regions only
+Architecture,1,9,University lecturer or tutor,1.7,2421,80,15,Not in shortage
+Architecture,1,10,Program or project administrator,1.3,5111,75,0,Not in shortage
+Architecture,5,1,Architect,35.7,2321,62,15,Not in shortage
+Architecture,5,2,Architectural draftsperson,13.3,3121,62,9,Not in shortage
+Architecture,5,3,Construction project manager,3.4,1331,50,93,Shortage in regions only
+Architecture,5,4,Interior designer,2.5,2325,55,58,Not in shortage
+Architecture,5,5,Graphic designer,2.4,2324,83,0,Not in shortage
+Architecture,5,6,Industrial designer,2.2,2323,60,18,Not in shortage
+Architecture,5,7,Program or project administrator,2.2,5111,75,0,Not in shortage
+Architecture,5,8,Urban and regional planner,1.6,2326,74,15,Not in shortage
+Architecture,5,9,University lecturer,1.5,2421,80,15,Not in shortage
+Architecture,5,10,Sales assistant,1.4,6211,78,100,Not rated
+Interior and landscape architecture,1,1,Interior designer,22.5,2325,55,58,Not in shortage
+Interior and landscape architecture,1,2,Landscape architect,15.6,2321,58,18,Not in shortage
+Interior and landscape architecture,1,3,Sales assistant,8.4,6211,78,100,Not rated
+Interior and landscape architecture,1,4,General clerk,3.6,5311,95,41,Not in shortage
+Interior and landscape architecture,1,5,Architectural draftsperson,3.0,3121,61,10,Not in shortage
+Interior and landscape architecture,1,6,Industrial designer,2.1,2323,60,18,Not in shortage
+Interior and landscape architecture,1,7,Graphic designer,2.1,2324,83,0,Not in shortage
+Interior and landscape architecture,1,8,Sales representative,1.8,6113,98,58,Not in shortage
+Interior and landscape architecture,1,9,Waiter,1.5,4315,43,100,Not in shortage
+Interior and landscape architecture,1,10,Other sales worker,1.5,6219,82,100,Not rated
+Interior and landscape architecture,5,1,Interior designer,26.5,2325,55,58,Not in shortage
+Interior and landscape architecture,5,2,Landscape architect,17.5,2321,57,18,Not in shortage
+Interior and landscape architecture,5,3,Sales assistant,3.2,6211,78,100,Not rated
+Interior and landscape architecture,5,4,Architectural draftsperson,2.9,3121,61,10,Not in shortage
+Interior and landscape architecture,5,5,Graphic designer,2.9,2324,83,0,Not in shortage
+Interior and landscape architecture,5,6,General clerk,2.2,5311,95,41,Not in shortage
+Interior and landscape architecture,5,7,Industrial designer,2.2,2323,60,18,Not in shortage
+Interior and landscape architecture,5,8,Sales representative,1.9,6113,98,58,Not in shortage
+Interior and landscape architecture,5,9,Program or project administrator,1.6,5111,75,0,Not in shortage
+Interior and landscape architecture,5,10,Landscape gardener,1.0,3622,6,17,Not rated
+Urban planning,1,1,Urban and regional planner,46.8,2326,74,15,Not in shortage
+Urban planning,1,2,General clerk,5.2,5311,95,41,Not in shortage
+Urban planning,1,3,Program or project administrator,3.2,5111,75,0,Not in shortage
+Urban planning,1,4,Sales assistant,2.3,6211,78,100,Not rated
+Urban planning,1,5,Architect or landscape architect,2.1,2321,60,16,Not in shortage
+Urban planning,1,6,Environmental consultant,1.8,2343,54,22,Not in shortage
+Urban planning,1,7,Construction project manager,0.9,1331,50,93,Shortage in regions only
+Urban planning,1,8,Office manager,0.9,5121,64,78,Not in shortage
+Urban planning,1,9,Architectural draftsperson,0.9,3121,58,24,Not in shortage
+Urban planning,1,10,Policy and planning manager,0.9,1324,55,43,Not in shortage
+Urban planning,5,1,Urban and regional planner,51.0,2326,74,15,Not in shortage
+Urban planning,5,2,Program or project administrator,4.5,5111,75,0,Not in shortage
+Urban planning,5,3,General clerk,3.1,5311,95,41,Not in shortage
+Urban planning,5,4,Environmental consultant,2.1,2343,54,22,Not in shortage
+Urban planning,5,5,Architect or landscape architect,2.1,2321,60,16,Not in shortage
+Urban planning,5,6,Construction project manager,1.7,1331,50,93,Shortage in regions only
+Urban planning,5,7,Policy and planning manager,1.7,1324,55,43,Not in shortage
+Urban planning,5,8,Policy analyst,1.2,2244,89,0,Not in shortage
+Urban planning,5,9,Corporate general manager,1.2,1112,47,39,Not in shortage
+Urban planning,5,10,Office manager,0.9,5121,64,78,Not in shortage
+Property,1,1,Valuer,31.9,2245,73,0,Not in shortage
+Property,1,2,Real estate sales agent,20.4,6121,70,50,Not in shortage
+Property,1,3,Construction project manager,3.7,1331,50,93,Shortage in regions only
+Property,1,4,General clerk,3.3,5311,95,41,Not in shortage
+Property,1,5,Program or project administrator,2.0,5111,75,0,Not in shortage
+Property,1,6,Management consultant,1.6,2247,86,9,Not in shortage
+Property,1,7,Accountant,1.6,2211,85,15,Not in shortage
+Property,1,8,Corporate general manager,1.6,1112,47,39,Not in shortage
+Property,1,9,Bank worker,0.8,5521,74,83,Not in shortage
+Property,1,10,Sales representative,0.8,6113,98,58,Not in shortage
+Property,5,1,Valuer,31.7,2245,73,0,Not in shortage
+Property,5,2,Real estate sales agent,21.3,6121,70,50,Not in shortage
+Property,5,3,Construction project manager,4.3,1331,50,93,Shortage in regions only
+Property,5,4,Program or project administrator,3.0,5111,75,0,Not in shortage
+Property,5,5,Corporate general manager,2.6,1112,47,39,Not in shortage
+Property,5,6,Management consultant,1.7,2247,86,9,Not in shortage
+Property,5,7,Accountant,1.7,2211,85,15,Not in shortage
+Property,5,8,General clerk,1.7,5311,95,41,Not in shortage
+Property,5,9,Office manager,1.3,5121,64,78,Not in shortage
+Property,5,10,Sales and marketing manager,0.9,1311,66,18,Not in shortage
+Business and commerce (general),1,1,Accountant,13.5,2211,85,15,Not in shortage
+Business and commerce (general),1,2,General clerk,4.8,5311,95,41,Not in shortage
+Business and commerce (general),1,3,Marketing specialist,3.9,2251,98,0,Not in shortage
+Business and commerce (general),1,4,Management consultant,3.6,2247,86,9,Not in shortage
+Business and commerce (general),1,5,Sales and marketing manager,3.5,1311,66,18,Not in shortage
+Business and commerce (general),1,6,Sales assistant,3.3,6211,78,100,Not rated
+Business and commerce (general),1,7,Human resource adviser,3.1,2231,83,42,Not in shortage
+Business and commerce (general),1,8,Bank worker,2.8,5521,74,83,Not in shortage
+Business and commerce (general),1,9,Corporate general manager,2.3,1112,47,39,Not in shortage
+Business and commerce (general),1,10,External auditor,2.3,2212,75,15,In shortage
+Business and commerce (general),5,1,Accountant,14.0,2211,85,15,Not in shortage
+Business and commerce (general),5,2,Sales and marketing manager,4.9,1311,66,18,Not in shortage
+Business and commerce (general),5,3,Marketing specialist,4.4,2251,98,0,Not in shortage
+Business and commerce (general),5,4,Management consultant,4.0,2247,86,9,Not in shortage
+Business and commerce (general),5,5,Human resource adviser,3.7,2231,83,42,Not in shortage
+Business and commerce (general),5,6,Corporate general manager,3.3,1112,47,39,Not in shortage
+Business and commerce (general),5,7,Program or project administrator,3.2,5111,75,0,Not in shortage
+Business and commerce (general),5,8,General clerk,3.0,5311,95,41,Not in shortage
+Business and commerce (general),5,9,Bank worker,2.7,5521,74,83,Not in shortage
+Business and commerce (general),5,10,Sales representative,2.1,6113,98,58,Not in shortage
+Accounting,1,1,Accountant,46.2,2211,85,15,Not in shortage
+Accounting,1,2,Accounts clerk,6.9,5511,92,0,Not in shortage
+Accounting,1,3,External auditor,4.5,2212,75,15,In shortage
+Accounting,1,4,General clerk,3.5,5311,95,41,Not in shortage
+Accounting,1,5,Bank worker,2.1,5521,74,83,Not in shortage
+Accounting,1,6,Sales assistant,1.9,6211,78,100,Not rated
+Accounting,1,7,Management consultant,1.8,2247,86,9,Not in shortage
+Accounting,1,8,Finance manager,1.8,1322,67,0,Not in shortage
+Accounting,1,9,Bookkeeper,1.4,5512,87,0,Not in shortage
+Accounting,1,10,Office manager,1.3,5121,64,78,Not in shortage
+Accounting,5,1,Accountant,47.5,2211,85,15,Not in shortage
+Accounting,5,2,Accounts clerk,5.2,5511,92,0,Not in shortage
+Accounting,5,3,External auditor,4.0,2212,75,15,In shortage
+Accounting,5,4,Finance manager,3.6,1322,67,0,Not in shortage
+Accounting,5,5,Management consultant,2.4,2247,86,9,Not in shortage
+Accounting,5,6,General clerk,2.3,5311,95,41,Not in shortage
+Accounting,5,7,Bank worker,2.3,5521,74,83,Not in shortage
+Accounting,5,8,Program or project administrator,1.9,5111,75,0,Not in shortage
+Accounting,5,9,Corporate general manager,1.3,1112,47,39,Not in shortage
+Accounting,5,10,Bookkeeper,1.1,5512,87,0,Not in shortage
+Economics and finance,1,1,Accountant,12.0,2211,85,15,Not in shortage
+Economics and finance,1,2,Bank worker,6.9,5521,74,83,Not in shortage
+Economics and finance,1,3,General clerk,4.8,5311,95,41,Not in shortage
+Economics and finance,1,4,Management consultant,4.7,2247,86,9,Not in shortage
+Economics and finance,1,5,Financial investment adviser,4.6,2223,92,14,Not in shortage
+Economics and finance,1,6,Marketing specialist,3.3,2251,98,0,Not in shortage
+Economics and finance,1,7,Accounts clerk,3.2,5511,92,0,Not in shortage
+Economics and finance,1,8,Economist,2.9,2243,89,0,Not in shortage
+Economics and finance,1,9,Sales assistant,2.6,6211,78,100,Not rated
+Economics and finance,1,10,"Auditor, company secretary or treasurer",2.2,2212,75,15,In shortage
+Economics and finance,5,1,Accountant,13.1,2211,85,15,Not in shortage
+Economics and finance,5,2,Bank worker,6.6,5521,74,83,Not in shortage
+Economics and finance,5,3,Financial investment adviser,5.5,2223,92,13,Not in shortage
+Economics and finance,5,4,Management consultant,5.3,2247,86,9,Not in shortage
+Economics and finance,5,5,Marketing specialist,3.7,2251,98,0,Not in shortage
+Economics and finance,5,6,Sales and marketing manager,3.4,1311,66,18,Not in shortage
+Economics and finance,5,7,Economist,3.0,2243,89,0,Not in shortage
+Economics and finance,5,8,Program or project administrator,2.5,5111,75,0,Not in shortage
+Economics and finance,5,9,"Auditor, company secretary or treasurer",2.4,2212,75,15,In shortage
+Economics and finance,5,10,Finance manager,2.4,1322,67,0,Not in shortage
+Actuarial studies,1,1,Actuary,13.8,2241,71,15,Not in shortage
+Actuarial studies,1,2,Statistical clerk,11.2,5523,99,0,Not in shortage
+Actuarial studies,1,3,Accountant,10.0,2211,85,15,Not in shortage
+Actuarial studies,1,4,Management consultant,8.8,2247,86,9,Not in shortage
+Actuarial studies,1,5,Financial investment adviser,3.8,2223,92,15,Not in shortage
+Actuarial studies,1,6,Corporate treasurer,3.8,2212,75,15,In shortage
+Actuarial studies,1,7,Bank worker,2.5,5521,74,83,Not in shortage
+Actuarial studies,1,8,Insurance broker,2.5,2221,82,19,Not in shortage
+Actuarial studies,1,9,IT business analyst,1.2,2611,91,15,Not in shortage
+Actuarial studies,1,10,Insurance agent,1.2,6112,85,27,Not in shortage
+Actuarial studies,5,1,Actuary,21.3,2241,71,15,Not in shortage
+Actuarial studies,5,2,Accountant,10.7,2211,85,15,Not in shortage
+Actuarial studies,5,3,Statistical clerk,9.3,5523,99,0,Not in shortage
+Actuarial studies,5,4,Management consultant,8.0,2247,86,9,Not in shortage
+Actuarial studies,5,5,Corporate treasurer,5.3,2212,75,15,In shortage
+Actuarial studies,5,6,Financial investment adviser,4.0,2223,92,15,Not in shortage
+Actuarial studies,5,7,Bank worker,2.7,5521,74,83,Not in shortage
+Actuarial studies,5,8,IT business analyst,1.3,2611,91,15,Not in shortage
+Actuarial studies,5,9,Insurance agent,1.3,6112,85,27,Not in shortage
+Actuarial studies,5,10,Insurance broker,1.3,2221,82,19,Not in shortage
+Marketing,1,1,Marketing specialist,18.6,2251,98,0,Not in shortage
+Marketing,1,2,Sales and marketing manager,15.8,1311,66,18,Not in shortage
+Marketing,1,3,Sales assistant,6.7,6211,78,100,Not rated
+Marketing,1,4,Sales representative,4.4,6113,98,58,Not in shortage
+Marketing,1,5,General clerk,4.3,5311,95,41,Not in shortage
+Marketing,1,6,Public relations professional,2.1,2253,87,22,Not in shortage
+Marketing,1,7,Checkout or cashier,1.6,6311,72,65,Not rated
+Marketing,1,8,Office manager,1.5,5121,64,78,Not in shortage
+Marketing,1,9,Other sales worker,1.5,6219,82,100,Not rated
+Marketing,1,10,Corporate general manager,1.4,1112,47,39,Not in shortage
+Marketing,5,1,Sales and marketing manager,21.6,1311,66,18,Not in shortage
+Marketing,5,2,Marketing specialist,20.6,2251,98,0,Not in shortage
+Marketing,5,3,Sales representative,4.6,6113,98,58,Not in shortage
+Marketing,5,4,General clerk,2.6,5311,95,41,Not in shortage
+Marketing,5,5,Corporate general manager,2.3,1112,47,39,Not in shortage
+Marketing,5,6,Sales assistant,2.2,6211,78,100,Not rated
+Marketing,5,7,Program or project administrator,2.1,5111,75,0,Not in shortage
+Marketing,5,8,Public relations professional,2.1,2253,87,22,Not in shortage
+Marketing,5,9,Office manager,1.5,5121,64,78,Not in shortage
+Marketing,5,10,Customer service manager,1.4,1492,73,72,Not in shortage
+"Events, tourism and sport management",1,1,Waiter,8.1,4315,43,100,Not in shortage
+"Events, tourism and sport management",1,2,Hotel or motel receptionist,7.5,5421,90,53,Not in shortage
+"Events, tourism and sport management",1,3,General clerk,5.8,5311,95,41,Not in shortage
+"Events, tourism and sport management",1,4,Other hospitality worker,5.5,4319,24,94,Not rated
+"Events, tourism and sport management",1,5,Conference and event organiser,4.9,1493,69,100,Not in shortage
+"Events, tourism and sport management",1,6,Travel consultant,4.3,4516,94,2,In shortage
+"Events, tourism and sport management",1,7,Sales assistant,4.0,6211,78,100,Not rated
+"Events, tourism and sport management",1,8,Sales and marketing manager,3.2,1311,66,18,Not in shortage
+"Events, tourism and sport management",1,9,Marketing specialist,2.6,2251,98,0,Not in shortage
+"Events, tourism and sport management",1,10,Hotel service manager,2.3,4314,54,100,Not in shortage
+"Events, tourism and sport management",5,1,Conference and event organiser,7.3,1493,69,100,Not in shortage
+"Events, tourism and sport management",5,2,Sales and marketing manager,4.9,1311,66,18,Not in shortage
+"Events, tourism and sport management",5,3,General clerk,4.9,5311,95,41,Not in shortage
+"Events, tourism and sport management",5,4,Travel consultant,4.0,4516,94,2,In shortage
+"Events, tourism and sport management",5,5,Marketing specialist,3.6,2251,98,0,Not in shortage
+"Events, tourism and sport management",5,6,Human resource adviser,3.6,2231,83,42,Not in shortage
+"Events, tourism and sport management",5,7,Receptionist,3.3,5421,90,53,Not in shortage
+"Events, tourism and sport management",5,8,Other hospitality worker,3.3,4319,24,94,Not rated
+"Events, tourism and sport management",5,9,Waiter,2.7,4315,43,100,Not in shortage
+"Events, tourism and sport management",5,10,Office manager,2.7,5121,64,78,Not in shortage
+Project management,1,1,Accountant,9.8,2211,85,15,Not in shortage
+Project management,1,2,General clerk,4.8,5311,95,41,Not in shortage
+Project management,1,3,Sales and marketing manager,4.1,1311,66,18,Not in shortage
+Project management,1,4,Marketing specialist,3.9,2251,98,0,Not in shortage
+Project management,1,5,Human resource adviser,3.6,2231,83,42,Not in shortage
+Project management,1,6,Sales assistant,3.4,6211,78,100,Not rated
+Project management,1,7,Management consultant,3.3,2247,86,9,Not in shortage
+Project management,1,8,Corporate general manager,3.0,1112,47,39,Not in shortage
+Project management,1,9,Bank worker,2.5,5521,74,83,Not in shortage
+Project management,1,10,Sales representative,2.3,6113,98,58,Not in shortage
+Project management,5,1,Accountant,10.2,2211,85,15,Not in shortage
+Project management,5,2,Sales and marketing manager,5.5,1311,66,18,Not in shortage
+Project management,5,3,Marketing specialist,4.5,2251,98,0,Not in shortage
+Project management,5,4,Human resource adviser,4.3,2231,83,42,Not in shortage
+Project management,5,5,Corporate general manager,4.0,1112,47,39,Not in shortage
+Project management,5,6,Management consultant,3.6,2247,86,9,Not in shortage
+Project management,5,7,Program or project administrator,3.2,5111,75,0,Not in shortage
+Project management,5,8,General clerk,3.1,5311,95,41,Not in shortage
+Project management,5,9,Bank worker,2.4,5521,74,83,Not in shortage
+Project management,5,10,Sales representative,2.3,6113,98,58,Not in shortage
+Law,1,1,Solicitor,41.9,2713,58,50,In shortage
+Law,1,2,Law clerk,7.0,5992,61,14,Not in shortage
+Law,1,3,General clerk,4.3,5311,95,41,Not in shortage
+Law,1,4,Accountant,3.7,2211,85,15,Not in shortage
+Law,1,5,Legal executive,3.3,5991,57,15,Not in shortage
+Law,1,6,Program or project administrator,2.6,5111,75,0,Not in shortage
+Law,1,7,Management consultant,1.5,2247,86,9,Not in shortage
+Law,1,8,Sales assistant,1.5,6211,78,100,Not rated
+Law,1,9,Human resource professional,1.1,2231,83,42,Not in shortage
+Law,1,10,Policy analyst,1.1,2244,89,0,Not in shortage
+Law,5,1,Solicitor,49.0,2713,58,50,In shortage
+Law,5,2,Program or project administrator,3.8,5111,75,0,Not in shortage
+Law,5,3,Accountant,3.4,2211,85,15,Not in shortage
+Law,5,4,Law clerk,2.8,5992,61,14,Not in shortage
+Law,5,5,General clerk,2.4,5311,95,41,Not in shortage
+Law,5,6,Policy and planning manager,2.2,1324,55,43,Not in shortage
+Law,5,7,Policy analyst,1.8,2244,89,0,Not in shortage
+Law,5,8,Management consultant,1.6,2247,86,9,Not in shortage
+Law,5,9,Corporate general manager,1.5,1112,47,39,Not in shortage
+Law,5,10,Chief executive or business owner,1.3,1111,46,26,Not in shortage
+"Criminology, policing and security",1,1,Sales assistant,7.5,6211,78,100,Not rated
+"Criminology, policing and security",1,2,General clerk,7.1,5311,95,41,Not in shortage
+"Criminology, policing and security",1,3,Welfare support worker,6.2,4117,55,77,Not in shortage
+"Criminology, policing and security",1,4,Police officer,4.4,4413,35,100,Not in shortage
+"Criminology, policing and security",1,5,Prison officer,3.5,4421,24,100,Not in shortage
+"Criminology, policing and security",1,6,Social worker,3.1,2725,53,62,Not in shortage
+"Criminology, policing and security",1,7,Program or project administrator,2.7,5111,75,0,Not in shortage
+"Criminology, policing and security",1,8,Other sales worker,2.2,6219,82,100,Not rated
+"Criminology, policing and security",1,9,Court or legal clerk,2.2,5992,61,14,Not in shortage
+"Criminology, policing and security",1,10,Office manager,2.2,5121,64,78,Not in shortage
+"Criminology, policing and security",5,1,Police officer,8.9,4413,35,100,Not in shortage
+"Criminology, policing and security",5,2,Welfare support worker,7.1,4117,55,77,Not in shortage
+"Criminology, policing and security",5,3,General clerk,7.1,5311,95,41,Not in shortage
+"Criminology, policing and security",5,4,Program or project administrator,5.8,5111,75,0,Not in shortage
+"Criminology, policing and security",5,5,Prison officer,5.3,4421,24,100,Not in shortage
+"Criminology, policing and security",5,6,Social worker,4.0,2725,53,62,Not in shortage
+"Criminology, policing and security",5,7,Office manager,2.7,5121,64,78,Not in shortage
+"Criminology, policing and security",5,8,Sales assistant,2.7,6211,78,100,Not rated
+"Criminology, policing and security",5,9,Intelligence and policy analyst,2.7,2244,89,0,Not in shortage
+"Criminology, policing and security",5,10,Court or legal clerk,2.2,5992,61,14,Not in shortage
+"Politics, international and social science",1,1,General clerk,8.1,5311,95,41,Not in shortage
+"Politics, international and social science",1,2,Program or project administrator,4.9,5111,75,0,Not in shortage
+"Politics, international and social science",1,3,Sales assistant,4.8,6211,78,100,Not rated
+"Politics, international and social science",1,4,Primary school teacher,3.1,2412,52,99,Not in shortage
+"Politics, international and social science",1,5,University lecturer or tutor,2.8,2421,80,15,Not in shortage
+"Politics, international and social science",1,6,Welfare support worker,2.4,4117,55,77,Not in shortage
+"Politics, international and social science",1,7,Secondary school teacher,2.3,2414,59,85,In shortage
+"Politics, international and social science",1,8,Policy analyst,2.3,2244,89,0,Not in shortage
+"Politics, international and social science",1,9,Office manager,2.1,5121,64,78,Not in shortage
+"Politics, international and social science",1,10,Social worker,1.8,2725,53,62,Not in shortage
+"Politics, international and social science",5,1,Program or project administrator,8.0,5111,75,0,Not in shortage
+"Politics, international and social science",5,2,General clerk,5.6,5311,95,41,Not in shortage
+"Politics, international and social science",5,3,Policy analyst,3.8,2244,89,0,Not in shortage
+"Politics, international and social science",5,4,Primary school teacher,3.6,2412,52,99,Not in shortage
+"Politics, international and social science",5,5,University lecturer or tutor,2.9,2421,80,15,Not in shortage
+"Politics, international and social science",5,6,Policy and planning manager,2.8,1324,55,43,Not in shortage
+"Politics, international and social science",5,7,Welfare support worker,2.8,4117,55,77,Not in shortage
+"Politics, international and social science",5,8,Secondary school teacher,2.6,2414,59,85,In shortage
+"Politics, international and social science",5,9,Marketing specialist,2.4,2251,98,0,Not in shortage
+"Politics, international and social science",5,10,Office manager,2.3,5121,64,78,Not in shortage
+Arts and humanities,1,1,General clerk,7.5,5311,95,41,Not in shortage
+Arts and humanities,1,2,Sales assistant,6.0,6211,78,100,Not rated
+Arts and humanities,1,3,Secondary school teacher,3.6,2414,59,85,In shortage
+Arts and humanities,1,4,Program or project administrator,2.8,5111,75,0,Not in shortage
+Arts and humanities,1,5,University lecturer or tutor,2.7,2421,80,15,Not in shortage
+Arts and humanities,1,6,Solicitor,2.4,2713,58,50,In shortage
+Arts and humanities,1,7,Waiter,2.2,4315,43,100,Not in shortage
+Arts and humanities,1,8,Checkout or cashier,1.9,6311,72,65,Not rated
+Arts and humanities,1,9,Bar attendant,1.9,4311,34,100,Not in shortage
+Arts and humanities,1,10,Office manager,1.9,5121,64,78,Not in shortage
+Arts and humanities,5,1,Program or project administrator,5.6,5111,75,0,Not in shortage
+Arts and humanities,5,2,General clerk,5.6,5311,95,41,Not in shortage
+Arts and humanities,5,3,Secondary school teacher,4.1,2414,59,85,In shortage
+Arts and humanities,5,4,Sales assistant,3.0,6211,78,100,Not rated
+Arts and humanities,5,5,Solicitor,2.9,2713,58,50,In shortage
+Arts and humanities,5,6,University lecturer or tutor,2.7,2421,80,15,Not in shortage
+Arts and humanities,5,7,Marketing specialist,2.5,2251,98,0,Not in shortage
+Arts and humanities,5,8,Sales and marketing manager,2.2,1311,66,18,Not in shortage
+Arts and humanities,5,9,Office manager,2.2,5121,64,78,Not in shortage
+Arts and humanities,5,10,Welfare support worker,2.1,4117,55,77,Not in shortage
+Psychology,1,1,Psychologist or psychotherapist,23.3,2723,65,51,In shortage
+Psychology,1,2,Welfare support worker,5.0,4117,55,77,Not in shortage
+Psychology,1,3,General clerk,4.7,5311,95,41,Not in shortage
+Psychology,1,4,Sales assistant,3.8,6211,78,100,Not rated
+Psychology,1,5,Social worker,3.3,2725,53,62,Not in shortage
+Psychology,1,6,University lecturer or tutor,3.2,2421,80,15,Not in shortage
+Psychology,1,7,Counsellor,3.0,2721,57,36,Not in shortage
+Psychology,1,8,Human resource professional,2.9,2231,83,42,Not in shortage
+Psychology,1,9,Program or project administrator,2.0,5111,75,0,Not in shortage
+Psychology,1,10,Primary school teacher,1.7,2412,52,99,Not in shortage
+Psychology,5,1,Psychologist or psychotherapist,27.6,2723,65,51,In shortage
+Psychology,5,2,Welfare support worker,5.1,4117,55,77,Not in shortage
+Psychology,5,3,Social worker,4.3,2725,53,62,Not in shortage
+Psychology,5,4,Program or project administrator,3.4,5111,75,0,Not in shortage
+Psychology,5,5,Human resource adviser,3.3,2231,83,42,Not in shortage
+Psychology,5,6,General clerk,3.2,5311,95,41,Not in shortage
+Psychology,5,7,University lecturer or tutor,3.1,2421,80,15,Not in shortage
+Psychology,5,8,Counsellor,2.9,2721,59,39,Not in shortage
+Psychology,5,9,Primary school teacher,1.7,2412,52,99,Not in shortage
+Psychology,5,10,Office manager,1.5,5121,64,78,Not in shortage
+Social work,1,1,Social worker,57.0,2725,53,62,Not in shortage
+Social work,1,2,Welfare support worker,10.4,4117,55,77,Not in shortage
+Social work,1,3,Counsellor,2.9,2721,57,35,Not in shortage
+Social work,1,4,General clerk,2.3,5311,95,41,Not in shortage
+Social work,1,5,Aged or disabled carer,1.6,4231,16,100,In shortage
+Social work,1,6,Sales assistant,1.3,6211,78,100,Not rated
+Social work,1,7,Program or project administrator,1.1,5111,75,0,Not in shortage
+Social work,1,8,Welfare worker,1.0,2726,54,83,Not in shortage
+Social work,1,9,Health and welfare services manager,1.0,1342,54,49,Not in shortage
+Social work,1,10,Office manager,0.8,5121,64,78,Not in shortage
+Social work,5,1,Social worker,65.5,2725,53,62,Not in shortage
+Social work,5,2,Welfare support worker,7.1,4117,55,77,Not in shortage
+Social work,5,3,Counsellor,3.0,2721,58,36,Not in shortage
+Social work,5,4,General clerk,1.7,5311,95,41,Not in shortage
+Social work,5,5,Program or project administrator,1.4,5111,75,0,Not in shortage
+Social work,5,6,Health and welfare services manager,1.0,1342,54,49,Not in shortage
+Social work,5,7,Aged or disabled carer,1.0,4231,16,100,In shortage
+Social work,5,8,Corporate general manager,0.8,1112,47,39,Not in shortage
+Social work,5,9,Office manager,0.8,5121,64,78,Not in shortage
+Social work,5,10,Welfare worker,0.8,2726,54,83,Not in shortage
+Counselling and youth work,1,1,Welfare support worker,13.3,4117,55,77,Not in shortage
+Counselling and youth work,1,2,Counsellor,11.8,2721,59,37,Not in shortage
+Counselling and youth work,1,3,Social worker,11.5,2725,53,62,Not in shortage
+Counselling and youth work,1,4,General clerk,3.9,5311,95,41,Not in shortage
+Counselling and youth work,1,5,Secondary school teacher,2.2,2414,59,85,In shortage
+Counselling and youth work,1,6,Welfare worker,2.0,2726,54,83,Not in shortage
+Counselling and youth work,1,7,Primary school teacher,2.0,2412,52,99,Not in shortage
+Counselling and youth work,1,8,Aged or disabled carer,2.0,4231,16,100,In shortage
+Counselling and youth work,1,9,Office manager,1.9,5121,64,78,Not in shortage
+Counselling and youth work,1,10,Program or project administrator,1.8,5111,75,0,Not in shortage
+Counselling and youth work,5,1,Social worker,13.0,2725,53,62,Not in shortage
+Counselling and youth work,5,2,Welfare support worker,12.8,4117,55,77,Not in shortage
+Counselling and youth work,5,3,Counsellor,12.7,2721,59,37,Not in shortage
+Counselling and youth work,5,4,General clerk,3.1,5311,95,41,Not in shortage
+Counselling and youth work,5,5,Program or project administrator,2.3,5111,75,0,Not in shortage
+Counselling and youth work,5,6,Psychologist or psychotherapist,2.2,2723,63,50,In shortage
+Counselling and youth work,5,7,Office manager,2.2,5121,64,78,Not in shortage
+Counselling and youth work,5,8,Secondary school teacher,2.1,2414,59,85,In shortage
+Counselling and youth work,5,9,Primary school teacher,2.0,2412,52,99,Not in shortage
+Counselling and youth work,5,10,Aged or disabled carer,2.0,4231,16,100,In shortage
+Early childhood teaching,1,1,Primary school teacher,35.7,2412,52,99,Not in shortage
+Early childhood teaching,1,2,Early childhood teacher,21.4,2411,32,83,In shortage
+Early childhood teaching,1,3,Child care worker,19.5,4211,28,100,In shortage
+Early childhood teaching,1,4,Child care centre manager,3.6,1341,42,100,Not in shortage
+Early childhood teaching,1,5,Teacher (level not stated),2.5,2410,54,93,Not rated
+Early childhood teaching,1,6,Education aide,1.9,4221,41,96,Not in shortage
+Early childhood teaching,1,7,General clerk,1.1,5311,95,41,Not in shortage
+Early childhood teaching,1,8,Sales assistant,1.1,6211,78,100,Not rated
+Early childhood teaching,1,9,Secondary school teacher,0.9,2414,59,85,In shortage
+Early childhood teaching,1,10,Special needs teacher,0.8,2415,55,87,In shortage
+Early childhood teaching,5,1,Primary school teacher,40.8,2412,52,99,Not in shortage
+Early childhood teaching,5,2,Early childhood teacher,22.6,2411,32,83,In shortage
+Early childhood teaching,5,3,Child care worker,13.5,4211,28,100,In shortage
+Early childhood teaching,5,4,Child care centre manager,4.0,1341,42,100,Not in shortage
+Early childhood teaching,5,5,Teacher (level not stated),2.1,2410,54,93,Not rated
+Early childhood teaching,5,6,Education aide,1.1,4221,41,96,Not in shortage
+Early childhood teaching,5,7,General clerk,1.0,5311,95,41,Not in shortage
+Early childhood teaching,5,8,Special needs teacher,1.0,2415,55,87,In shortage
+Early childhood teaching,5,9,Secondary school teacher,1.0,2414,59,85,In shortage
+Early childhood teaching,5,10,Office manager,0.7,5121,64,78,Not in shortage
+Primary teaching,1,1,Primary school teacher,69.4,2412,52,99,Not in shortage
+Primary teaching,1,2,Teacher (level not stated),3.1,2410,54,93,Not rated
+Primary teaching,1,3,Secondary school teacher,2.8,2414,59,85,In shortage
+Primary teaching,1,4,Child carer,1.9,4211,28,100,In shortage
+Primary teaching,1,5,Early childhood teacher,1.8,2411,32,83,In shortage
+Primary teaching,1,6,Middle school teacher,1.6,2413,61,81,In shortage
+Primary teaching,1,7,Sales assistant,1.5,6211,78,100,Not rated
+Primary teaching,1,8,General clerk,1.3,5311,95,41,Not in shortage
+Primary teaching,1,9,Special needs teacher,1.1,2415,55,87,In shortage
+Primary teaching,1,10,Teachers' aide,1.1,4221,41,96,Not in shortage
+Primary teaching,5,1,Primary school teacher,74.3,2412,52,99,Not in shortage
+Primary teaching,5,2,Secondary school teacher,3.5,2414,59,85,In shortage
+Primary teaching,5,3,Teacher (level not stated),2.6,2410,54,93,Not rated
+Primary teaching,5,4,Middle school teacher,1.6,2413,61,81,In shortage
+Primary teaching,5,5,Early childhood teacher,1.6,2411,32,83,In shortage
+Primary teaching,5,6,Special needs teacher,1.4,2415,55,87,In shortage
+Primary teaching,5,7,Child care worker,0.9,4211,28,100,In shortage
+Primary teaching,5,8,General clerk,0.9,5311,95,41,Not in shortage
+Primary teaching,5,9,Office manager,0.6,5121,64,78,Not in shortage
+Primary teaching,5,10,Teachers' aide,0.5,4221,41,96,Not in shortage
+Secondary teaching,1,1,Secondary school teacher,59.2,2414,59,85,In shortage
+Secondary teaching,1,2,Primary school teacher,6.7,2412,52,99,Not in shortage
+Secondary teaching,1,3,Teacher (level not stated),3.4,2410,54,93,Not rated
+Secondary teaching,1,4,Middle school teacher,2.5,2413,61,81,In shortage
+Secondary teaching,1,5,Private tutor,2.1,2492,72,67,Not in shortage
+Secondary teaching,1,6,Sales assistant,1.8,6211,78,100,Not rated
+Secondary teaching,1,7,General clerk,1.1,5311,95,41,Not in shortage
+Secondary teaching,1,8,Special needs teacher,0.7,2415,55,87,In shortage
+Secondary teaching,1,9,Checkout or cashier,0.7,6311,72,65,Not rated
+Secondary teaching,1,10,Sports coach or instructor,0.7,4523,40,74,In shortage
+Secondary teaching,5,1,Secondary school teacher,64.9,2414,59,85,In shortage
+Secondary teaching,5,2,Primary school teacher,7.0,2412,52,99,Not in shortage
+Secondary teaching,5,3,Teacher (level not stated),2.9,2410,54,93,Not rated
+Secondary teaching,5,4,Middle school teacher,2.5,2413,61,81,In shortage
+Secondary teaching,5,5,Private tutor,1.8,2492,72,67,Not in shortage
+Secondary teaching,5,6,Special needs teacher,0.9,2415,55,87,In shortage
+Secondary teaching,5,7,General clerk,0.8,5311,95,41,Not in shortage
+Secondary teaching,5,8,University lecturer,0.6,2421,80,15,Not in shortage
+Secondary teaching,5,9,Program or project administrator,0.6,5111,75,0,Not in shortage
+Secondary teaching,5,10,Sales assistant,0.4,6211,78,100,Not rated
+Media and communication,1,1,Journalist or writer,8.8,2124,96,0,Not in shortage
+Media and communication,1,2,Public relations professional,7.1,2253,87,22,Not in shortage
+Media and communication,1,3,Sales assistant,7.1,6211,78,100,Not rated
+Media and communication,1,4,Marketing specialist,6.9,2251,98,0,Not in shortage
+Media and communication,1,5,General clerk,5.6,5311,95,41,Not in shortage
+Media and communication,1,6,Sales and marketing manager,5.0,1311,66,18,Not in shortage
+Media and communication,1,7,Graphic designer,2.9,2324,83,0,Not in shortage
+Media and communication,1,8,Media producer,2.3,2121,61,29,Not in shortage
+Media and communication,1,9,Sales representative,2.2,6113,98,58,Not in shortage
+Media and communication,1,10,Bar attendant,1.9,4311,34,100,Not in shortage
+Media and communication,5,1,Marketing specialist,9.6,2251,98,0,Not in shortage
+Media and communication,5,2,Sales and marketing manager,8.6,1311,66,18,Not in shortage
+Media and communication,5,3,Journalist or writer,8.2,2124,96,0,Not in shortage
+Media and communication,5,4,Public relations professional,8.1,2253,87,22,Not in shortage
+Media and communication,5,5,Media producer,3.6,2121,60,30,Not in shortage
+Media and communication,5,6,General clerk,3.5,5311,95,41,Not in shortage
+Media and communication,5,7,Graphic designer,3.2,2324,83,0,Not in shortage
+Media and communication,5,8,Sales assistant,2.9,6211,78,100,Not rated
+Media and communication,5,9,Program or project administrator,2.8,5111,75,0,Not in shortage
+Media and communication,5,10,Sales representative,2.3,6113,98,58,Not in shortage
+Design,1,1,Graphic designer,26.9,2324,83,0,Not in shortage
+Design,1,2,Sales assistant,10.6,6211,78,100,Not rated
+Design,1,3,Industrial designer,4.6,2323,60,18,Not in shortage
+Design,1,4,General clerk,3.6,5311,95,41,Not in shortage
+Design,1,5,Waiter,2.6,4315,43,100,Not in shortage
+Design,1,6,Other sales worker,2.4,6219,82,100,Not rated
+Design,1,7,Office cashier,2.1,6311,72,65,Not rated
+Design,1,8,Barista or bar attendant,2.0,4311,34,100,Not in shortage
+Design,1,9,Sales representative,1.8,6113,98,58,Not in shortage
+Design,1,10,Marketing specialist,1.8,2251,98,0,Not in shortage
+Design,5,1,Graphic designer,32.2,2324,83,0,Not in shortage
+Design,5,2,Industrial designer,5.4,2323,60,18,Not in shortage
+Design,5,3,Sales assistant,4.9,6211,78,100,Not rated
+Design,5,4,Marketing specialist,2.7,2251,98,0,Not in shortage
+Design,5,5,General clerk,2.6,5311,95,41,Not in shortage
+Design,5,6,Sales and marketing manager,2.5,1311,66,18,Not in shortage
+Design,5,7,Interior designer,1.8,2325,55,58,Not in shortage
+Design,5,8,Sales representative,1.7,6113,98,58,Not in shortage
+Design,5,9,Program or project administrator,1.5,5111,75,0,Not in shortage
+Design,5,10,Retail manager,1.5,1421,68,100,Not in shortage
+"Film, animation and media arts",1,1,Sales assistant,8.7,6211,78,100,Not rated
+"Film, animation and media arts",1,2,Film or video editor,7.3,2123,55,47,Not in shortage
+"Film, animation and media arts",1,3,Performing arts technician,5.6,3995,42,86,Not in shortage
+"Film, animation and media arts",1,4,Film or TV production assistant,4.2,5999,93,41,Not in shortage
+"Film, animation and media arts",1,5,Media producer,3.8,2121,60,30,Not in shortage
+"Film, animation and media arts",1,6,Bar attendant,3.5,4311,34,100,Not in shortage
+"Film, animation and media arts",1,7,Office cashier,2.4,6311,72,65,Not rated
+"Film, animation and media arts",1,8,General clerk,2.4,5311,95,41,Not in shortage
+"Film, animation and media arts",1,9,Waiter,2.4,4315,43,100,Not in shortage
+"Film, animation and media arts",1,10,Graphic designer,2.1,2324,83,0,Not in shortage
+"Film, animation and media arts",5,1,Film or video editor,10.5,2123,55,46,Not in shortage
+"Film, animation and media arts",5,2,Media producer,6.2,2121,59,30,Not in shortage
+"Film, animation and media arts",5,3,Sales assistant,5.5,6211,78,100,Not rated
+"Film, animation and media arts",5,4,Performing arts technician,5.1,3995,42,86,Not in shortage
+"Film, animation and media arts",5,5,Film or TV production assistant,4.4,5999,93,41,Not in shortage
+"Film, animation and media arts",5,6,Graphic designer,2.5,2324,83,0,Not in shortage
+"Film, animation and media arts",5,7,General clerk,2.2,5311,95,41,Not in shortage
+"Film, animation and media arts",5,8,Barista or bar attendant,1.8,4311,34,100,Not in shortage
+"Film, animation and media arts",5,9,University lecturer,1.5,2421,80,15,Not in shortage
+"Film, animation and media arts",5,10,Storeperson,1.5,7411,32,100,Not rated
+Music and performing arts,1,1,Private music teacher,8.5,2492,72,67,Not in shortage
+Music and performing arts,1,2,Sales assistant,8.0,6211,78,100,Not rated
+Music and performing arts,1,3,Music professional,7.4,2112,33,63,Not in shortage
+Music and performing arts,1,4,"Actor, dancer or entertainer",6.9,2111,32,100,Not in shortage
+Music and performing arts,1,5,Waiter,3.3,4315,43,100,Not in shortage
+Music and performing arts,1,6,Secondary school teacher,3.2,2414,59,85,In shortage
+Music and performing arts,1,7,General clerk,3.1,5311,95,41,Not in shortage
+Music and performing arts,1,8,Bar attendant,2.7,4311,34,100,Not in shortage
+Music and performing arts,1,9,Other sales worker,1.6,6219,82,100,Not rated
+Music and performing arts,1,10,Sound technician,1.5,3995,42,86,Not in shortage
+Music and performing arts,5,1,Private music teacher,9.2,2492,72,67,Not in shortage
+Music and performing arts,5,2,Music professional,7.7,2112,33,63,Not in shortage
+Music and performing arts,5,3,"Actor, dancer or entertainer",6.2,2111,32,100,Not in shortage
+Music and performing arts,5,4,Sales assistant,5.0,6211,78,100,Not rated
+Music and performing arts,5,5,Secondary school teacher,3.9,2414,59,85,In shortage
+Music and performing arts,5,6,General clerk,2.3,5311,95,41,Not in shortage
+Music and performing arts,5,7,Barista or bar attendant,1.8,4311,34,100,Not in shortage
+Music and performing arts,5,8,Sound technician,1.7,3995,42,86,Not in shortage
+Music and performing arts,5,9,Waiter,1.3,4315,43,100,Not in shortage
+Music and performing arts,5,10,Program or project administrator,1.3,5111,75,0,Not in shortage
+Fine arts,1,1,Sales assistant,10.5,6211,78,100,Not rated
+Fine arts,1,2,General clerk,4.8,5311,95,41,Not in shortage
+Fine arts,1,3,Graphic designer,4.3,2324,83,0,Not in shortage
+Fine arts,1,4,Waiter,3.6,4315,43,100,Not in shortage
+Fine arts,1,5,Barista or bar attendant,2.9,4311,34,100,Not in shortage
+Fine arts,1,6,Other sales worker,2.5,6219,82,100,Not rated
+Fine arts,1,7,University lecturer or tutor,2.4,2421,80,15,Not in shortage
+Fine arts,1,8,Photographer,2.1,2113,62,100,Not in shortage
+Fine arts,1,9,Visual artist or craftsperson,1.8,2114,40,37,Not in shortage
+Fine arts,1,10,Office cashier,1.8,6311,72,65,Not rated
+Fine arts,5,1,Sales assistant,6.6,6211,78,100,Not rated
+Fine arts,5,2,Graphic designer,5.5,2324,83,0,Not in shortage
+Fine arts,5,3,General clerk,3.6,5311,95,41,Not in shortage
+Fine arts,5,4,University lecturer,2.8,2421,80,15,Not in shortage
+Fine arts,5,5,Visual artist or craftsperson,2.0,2114,40,37,Not in shortage
+Fine arts,5,6,Photographer,2.0,2113,62,100,Not in shortage
+Fine arts,5,7,Office manager,1.7,5121,64,78,Not in shortage
+Fine arts,5,8,"Actor, dancer or entertainer",1.5,2111,32,100,Not in shortage
+Fine arts,5,9,Program or project administrator,1.5,5111,75,0,Not in shortage
+Fine arts,5,10,Barista or bar attendant,1.5,4311,34,100,Not in shortage

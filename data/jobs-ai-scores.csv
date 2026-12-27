@@ -1,0 +1,266 @@
+﻿job_code_anzsco,job_group,ai_task_exposure_0_100,study_jsa_automation,study_ilo_2025,study_microsoft,study_anthropic,physical_work_0_100,face_to_face_0_100,licence_needed,robot_exposure_0_100,protection_0_100,hiring_left_slow_pct,hiring_left_middle_pct,hiring_left_fast_pct,hiring_left_robots_pct,shortage_rating_2026,shortage_history_2021_to_2026,job_growth_10_years_pct
+1111,Chief Executives and Managing Directors,46,27,65,47,41,13,60,No,9,26,98,96,58,57,Not in shortage,NNNNNN,17.3
+1112,General Managers,47,38,65,24,61,26,51,No,29,39,98,96,64,57,Not in shortage,NNNNNN,17.5
+1113,Legislators,46,27,49,69,37,13,60,No,9,26,98,95,57,56,Not rated,,16.7
+1211,Aquaculture Farmers,39,61,26,16,48,65,49,No,73,97,100,100,99,51,Not in shortage,NNNNNN,14.4
+1311,"Advertising, Public Relations and Sales Manager",66,56,72,61,67,16,46,No,9,18,91,79,28,26,Not in shortage,NNSSNN,19.3
+1321,Corporate Services Managers,46,71,75,18,15,52,63,No,9,90,100,99,94,90,Not in shortage,SNNNNN,24.8
+1322,Finance Managers,67,71,61,43,87,4,28,No,19,0,89,73,12,12,Not in shortage,NNNNNN,23.9
+1323,Human Resource Managers,48,53,57,36,43,16,56,No,9,28,98,94,56,54,Not in shortage,NNNNNN,24.6
+1324,Policy and Planning Managers,55,59,57,41,52,33,44,No,24,43,97,92,57,47,Not in shortage,NNNNNN,24.6
+1325,Research and Development Managers,57,68,72,26,53,31,41,No,35,37,96,89,49,36,Not in shortage,NSNNNN,23.8
+1331,Construction Managers,50,44,53,40,59,60,52,Partly,9,93,100,99,95,89,Shortage in regions only,SSSSSR,21.0
+1332,Engineering Managers,56,53,70,50,44,29,36,No,40,29,95,89,44,30,Not in shortage,SSSSNN,17.1
+1335,Production Managers,47,64,59,29,36,38,40,No,43,47,99,97,69,54,Not in shortage,NNNNNN,16.9
+1336,"Supply, Distribution and Procurement Managers",67,82,65,47,64,20,36,No,23,15,91,77,26,20,Not in shortage,NNNNNN,16.9
+1341,Child Care Centre Managers,42,38,48,33,42,59,85,Partly,9,100,100,100,100,100,Not in shortage,NNNNNN,21.1
+1342,Health and Welfare Services Managers,54,41,59,48,61,26,63,No,9,49,97,93,62,59,Not in shortage,NNNNNN,35.4
+1351,ICT Managers,62,56,78,46,63,14,25,No,9,0,91,78,12,12,Not in shortage,SNNNNN,27.6
+1391,Commissioned Officers (Management),57,61,65,46,53,35,61,No,24,61,97,93,68,57,Not rated,,23.5
+1399,Other Specialist Managers,57,53,72,41,52,33,44,No,24,43,96,90,54,44,Not in shortage,SNNNNN,22.3
+139912,Environmental manager,53,53,65,26,53,31,41,No,35,37,97,92,55,43,Not in shortage,SNNNNN,22.3
+139913,Laboratory manager,53,53,65,26,53,31,41,No,35,37,97,92,55,43,Not in shortage,SNNNNN,22.3
+139914,Quality assurance manager,46,53,65,29,36,38,40,No,43,47,99,97,70,55,Not in shortage,SNNNNN,22.3
+1411,Cafe and Restaurant Managers,41,68,57,19,15,83,73,No,62,100,100,100,100,82,Not in shortage,NNNNNN,10.8
+1413,Hotel and Motel Managers,63,71,61,58,60,40,74,No,33,82,98,96,84,66,Not in shortage,NSNSNN,10.6
+1414,Licensed Club Managers,46,64,50,55,15,67,66,No,58,100,100,100,100,75,Not in shortage,NSNNNN,10.7
+1421,Retail Managers,68,76,78,35,73,51,79,No,55,100,100,100,100,65,Not in shortage,NSRNNN,10.8
+1491,"Amusement, Fitness and Sports Centre Managers",63,69,50,81,44,51,66,No,49,91,99,98,92,58,Not in shortage,NNNNNN,15.6
+1492,"Call, Contact Centre and Customer Service Managers",73,82,65,80,65,41,62,No,9,72,96,91,75,70,Not in shortage,NNNNNN,15.8
+1493,Conference and Event Organisers,69,82,82,42,56,66,81,No,9,100,100,100,100,100,Not in shortage,NNNNNN,15.1
+1499,"Other Hospitality, Retail and Service Managers",45,56,50,28,42,54,57,No,49,89,100,99,94,71,Not in shortage,NNNNNN,15.3
+2111,"Actors, Dancers and Other Entertainers",32,24,34,23,45,72,52,No,32,100,100,100,100,93,Not in shortage,NNNNNN,16.2
+2112,Music Professionals,33,22,44,26,38,46,44,No,41,63,100,100,89,76,Not in shortage,NNNNNN,16.1
+2113,Photographers,62,24,70,80,66,68,52,No,50,100,100,100,100,58,Not in shortage,NNNNNN,14.1
+2114,Visual Arts and Crafts Professionals,40,6,26,60,67,48,13,No,71,37,100,100,72,38,Not in shortage,NNNNNN,16.7
+2121,"Artistic Directors, Media Producers and Presenters",71,61,75,86,53,23,45,No,23,27,91,77,36,29,Not in shortage,NNNNNN,20.2
+212112,Media producer,58,61,61,52,56,28,39,No,29,30,95,88,42,32,Not in shortage,NNNNNN,20.2
+2122,"Authors, and Book and Script Editors",93,85,90,100,85,7,22,No,9,0,80,50,12,12,Not in shortage,NNNNNN,20.1
+2123,"Film, Television, Radio and Stage Directors",56,53,61,39,64,31,44,No,23,40,96,90,52,44,Not in shortage,NNNNNN,20.0
+212314,Film or video editor,54,53,61,27,68,33,50,No,9,49,97,93,62,59,Not in shortage,NNNNNN,20.0
+2124,Journalists and Other Writers,96,89,89,100,86,7,13,No,25,0,80,50,12,12,Not in shortage,NNNNNN,20.6
+2211,Accountants,85,85,86,64,94,5,19,Partly,25,15,85,62,26,26,Not in shortage,SNNNNN,19.5
+2212,"Auditors, Company Secretaries and Corporate Treasurers",75,69,86,55,90,4,24,Partly,23,15,88,71,26,26,In shortage,SSSSSS,19.6
+2221,Financial Brokers,82,73,92,74,77,14,51,Partly,23,19,86,66,30,26,Not in shortage,NNNNNN,15.6
+2222,Financial Dealers,93,96,96,73,90,9,42,No,9,3,81,52,15,14,Not in shortage,NNNNNN,15.5
+222311,Financial investment adviser,92,76,93,98,88,1,44,Partly,9,15,83,57,26,26,Not in shortage,NNSSNN,15.8
+222312,Financial investment manager,87,76,98,69,94,4,28,No,18,0,81,53,12,12,Not in shortage,NNSSNN,15.8
+2231,Human Resource Professionals,83,80,80,67,93,22,62,No,9,42,90,75,49,47,Not in shortage,NNSNNN,18.4
+224111,Actuary,71,88,92,48,46,2,13,Partly,9,15,90,74,26,26,Not in shortage,NNNNNN,29.5
+224112,Mathematician,97,88,92,99,89,2,9,No,9,0,80,50,12,12,Not in shortage,NNNNNN,29.5
+224113,Statistician,95,88,92,94,89,3,10,No,9,0,80,50,12,12,Not in shortage,NNNNNN,29.5
+2242,"Archivists, Curators and Records Managers",83,79,81,84,75,58,45,No,39,83,97,93,85,54,Not in shortage,NNNNNN,33.3
+2243,Economists,89,89,90,97,71,1,11,No,9,0,80,51,12,12,Not in shortage,NNNNNN,28.2
+2244,Intelligence and Policy Analysts,89,87,75,99,85,5,30,No,9,0,80,51,12,12,Not in shortage,NNNNNN,29.7
+2245,Land Economists and Valuers,73,68,80,73,,20,14,No,41,0,87,67,12,12,Not in shortage,NNNNNN,30.7
+2246,Librarians,82,81,90,81,66,34,71,No,32,70,95,87,74,59,Not in shortage,NNNNNN,29.2
+2247,Management and Organisation Analysts,86,82,80,98,71,14,40,No,9,9,83,58,20,19,Not in shortage,NNNNNN,28.8
+2249,Other Information and Organisation Professionals,71,59,75,71,70,17,27,No,34,3,88,70,15,12,Not in shortage,NNNNNN,29.3
+2251,Advertising and Marketing Professionals,98,85,90,97,97,1,4,No,9,0,80,50,12,12,Not in shortage,NSSNNN,23.6
+2252,ICT Sales Professionals,91,88,86,93,85,9,16,No,31,0,80,50,12,12,Not in shortage,NNNNNN,23.9
+2253,Public Relations Professionals,87,71,76,98,95,9,61,No,9,22,85,63,32,31,Not in shortage,NNNNNN,24.8
+2254,Technical Sales Representatives,93,92,85,94,85,18,17,No,43,0,80,50,12,12,Not in shortage,NSSNNN,23.3
+2311,Air Transport Professionals,39,38,47,39,31,44,44,Yes,61,60,100,100,83,73,In shortage,NNSSSS,15.4
+231111,Aeroplane pilot,33,38,41,33,15,52,50,Yes,69,78,100,100,94,70,In shortage,NNSSSS,15.4
+231112,Air traffic controller,46,38,49,54,37,23,39,Yes,9,50,99,97,72,72,In shortage,NNSSSS,15.4
+231113,Flying instructor,36,38,41,48,15,67,59,Yes,69,100,100,100,100,70,In shortage,NNSSSS,15.4
+2312,Marine Transport Professionals,24,27,39,18,15,80,52,Yes,70,100,100,100,100,70,In shortage,NNNSSS,13.8
+232111,Architect,62,71,61,55,56,18,36,Partly,9,15,92,81,26,26,Not in shortage,NNSSNN,21.2
+232112,Landscape architect,56,71,61,70,15,21,38,No,9,18,95,87,35,32,Not in shortage,NNSSNN,21.2
+232212,Surveyor,53,59,78,43,22,70,31,Partly,40,89,99,99,92,60,In shortage,SSSSSS,22.1
+232214,Other spatial scientist,63,59,78,55,53,33,40,No,30,39,94,86,46,33,In shortage,SSSSSS,22.1
+2323,"Fashion, Industrial and Jewellery Designers",60,58,55,74,45,33,18,No,31,18,93,84,29,15,Not in shortage,NNNNNN,22.4
+2324,"Graphic and Web Designers, and Illustrators",83,78,84,83,78,4,14,No,9,0,83,57,12,12,Not in shortage,NNNNNN,21.8
+2325,Interior Designers,55,68,61,68,15,39,51,No,32,58,98,94,68,54,Not in shortage,NNSNNN,21.8
+2326,Urban and Regional Planners,74,69,74,97,56,5,54,Partly,39,15,88,71,26,26,Not in shortage,RNRSRN,21.8
+233111,Chemical engineer,42,38,55,55,15,32,26,No,35,24,99,98,63,55,Not in shortage,NSSSNN,24.9
+233112,Materials engineer,42,38,55,57,15,37,24,No,9,30,99,98,66,63,Not in shortage,NSSSNN,24.9
+2332,Civil Engineering Professionals,49,44,48,68,32,30,37,Partly,41,32,98,94,57,46,In shortage,SSSSSS,24.2
+233213,Quantity surveyor,58,44,48,81,58,22,13,No,38,0,93,82,17,17,In shortage,SSSSSS,24.2
+2333,Electrical Engineers,42,44,49,26,47,44,28,Partly,9,45,99,99,73,70,In shortage,SSSSSS,24.7
+2334,Electronics Engineers,70,48,75,85,56,42,22,No,34,36,92,81,44,25,In shortage,NSSSNS,23.9
+2335,"Industrial, Mechanical and Production Engineers",61,54,54,82,47,48,26,Partly,39,49,96,89,56,30,In shortage,SSSSNS,24.1
+233511,Industrial engineer,61,54,61,81,42,51,28,No,38,56,96,91,62,35,In shortage,SSSSNS,24.1
+233512,Mechanical engineer,61,54,50,82,53,46,23,Partly,39,44,95,88,51,26,In shortage,SSSSNS,24.1
+233513,Production or plant engineer,61,54,61,81,42,51,28,No,38,56,96,91,62,35,In shortage,SSSSNS,24.1
+233600,Mining engineer (general),46,44,46,73,15,40,29,Partly,56,39,99,97,66,52,In shortage,SSSSSS,24.9
+233611,Mining engineer,46,44,46,73,15,40,29,Partly,56,39,99,97,66,52,In shortage,SSSSSS,24.9
+233612,Petroleum engineer,43,44,46,66,15,19,32,No,9,10,99,97,54,53,In shortage,SSSSSS,24.9
+233911,Aeronautical engineer,55,44,50,64,53,35,29,No,9,33,96,90,49,45,Not in shortage,NSSSSN,24.9
+233913,Biomedical engineer,62,44,48,90,60,41,21,No,43,34,94,86,42,18,Not in shortage,NSSSSN,24.9
+233914,Engineering technologist,53,44,48,67,40,79,29,No,79,100,100,100,100,31,Not in shortage,NSSSSN,24.9
+233915,Environmental engineer,57,44,65,68,42,43,42,No,9,56,97,93,65,60,Not in shortage,NSSSSN,24.9
+233999,Other engineer,55,44,48,68,51,47,23,No,46,46,97,92,59,33,Not in shortage,NSSSSN,24.9
+234111,Agricultural consultant,54,53,46,58,45,57,35,No,46,72,98,96,80,50,In shortage,SSSSSS,17.0
+234112,Agricultural scientist,54,53,46,58,45,57,35,No,46,72,98,96,80,50,In shortage,SSSSSS,17.0
+234113,Forester,32,53,46,12,15,71,31,No,69,89,100,100,97,48,In shortage,SSSSSS,17.0
+234211,Chemist,67,44,70,74,73,53,32,No,84,64,96,90,68,12,Not in shortage,NNNNNN,18.9
+234212,Food technologist,57,44,55,82,42,53,41,No,61,71,98,95,76,35,Not in shortage,NNNNNN,18.9
+234213,Wine maker,57,44,55,82,42,53,41,No,61,71,98,95,76,35,Not in shortage,NNNNNN,18.9
+234311,Conservation officer,43,41,65,47,15,77,51,No,37,100,100,100,100,87,Not in shortage,NNNNNN,21.0
+234312,Environmental consultant,54,41,65,55,46,31,25,Partly,32,22,96,89,42,37,Not in shortage,NNNNNN,21.0
+234313,Environmental research scientist,54,41,65,55,46,31,25,No,32,22,96,89,42,31,Not in shortage,NNNNNN,21.0
+234314,Park ranger,42,41,65,38,15,86,54,No,46,100,100,100,100,87,Not in shortage,NNNNNN,21.0
+2344,"Geologists, Geophysicists and Hydrogeologists",53,44,57,55,44,63,30,No,46,77,99,97,83,51,In shortage,SSSSSS,24.5
+2345,Life Scientists,61,34,72,71,63,43,31,No,66,46,95,88,52,14,Not in shortage,NNNNNN,21.9
+2346,Medical Laboratory Scientists,44,48,55,26,,49,30,No,72,55,99,98,76,37,Not in shortage,NNNNNN,28.9
+2349,Other Natural and Physical Science Professionals,65,44,80,69,63,17,27,No,57,3,90,75,15,12,Shortage in regions only,NNNNNR,30.8
+234912,Metallurgist,42,44,46,57,15,22,24,No,9,7,99,98,55,53,Shortage in regions only,NNNNNR,30.8
+234914,Physicist,67,44,65,74,75,14,18,No,45,0,89,73,12,12,Shortage in regions only,NNNNNR,30.8
+234915,Exercise physiologist,27,44,24,31,15,75,93,No,30,100,100,100,100,100,Shortage in regions only,NNNNNR,30.8
+2411,Early Childhood (Pre-primary School) Teachers,32,29,26,57,15,51,57,Yes,47,83,100,100,95,79,In shortage,SSSSSS,17.7
+2412,Primary School Teachers,52,41,39,60,57,48,79,Yes,40,99,100,100,99,78,Not in shortage,NSSSSN,17.1
+2413,Middle School Teachers,61,48,48,57,85,41,71,Yes,35,81,98,96,83,64,In shortage,NNSSSS,17.1
+2414,Secondary School Teachers,59,51,48,56,76,46,68,Yes,38,85,99,97,87,64,In shortage,NSSSSS,17.1
+2415,Special Education Teachers,55,53,44,58,58,46,69,Yes,30,87,99,98,90,73,In shortage,NSSSSS,17.9
+2421,University Lecturers and Tutors,80,68,61,95,80,15,45,No,9,15,86,66,26,24,Not in shortage,NNNNNN,24.4
+2422,Vocational Education Teachers,65,76,55,59,66,66,58,No,27,100,100,100,100,83,In shortage,NSSSSS,23.8
+2492,Private Tutors and Teachers,72,80,55,80,72,36,65,No,33,67,96,90,71,55,Not in shortage,NNNNNN,17.1
+2511,Nutrition Professionals,73,59,74,72,86,21,75,No,39,54,94,85,60,48,Not in shortage,NNNNNN,36.1
+2512,Medical Imaging Professionals,23,34,26,19,15,80,81,Yes,62,100,100,100,100,86,In shortage,NSSSSS,38.8
+2513,Occupational and Environmental Health Professionals,39,53,44,42,15,55,51,No,66,85,100,100,94,59,Not in shortage,NNNNNN,23.4
+2514,Optometrists and Orthoptists,17,22,29,12,15,54,96,Yes,9,100,100,100,100,100,Not in shortage,RSSSNN,38.7
+2515,Pharmacists,60,41,51,86,54,36,86,Yes,58,87,99,97,89,60,In shortage,RSSSSS,24.7
+2519,Other Health Diagnostic and Promotion Professionals,35,34,24,23,53,59,88,No,30,100,100,100,100,99,Not in shortage,NNNNNN,32.6
+2521,Chiropractors and Osteopaths,26,44,24,26,15,99,80,Yes,9,100,100,100,100,100,In shortage,NNNNSS,41.7
+2522,Complementary Health Therapists,26,31,50,10,15,61,82,Yes,65,100,100,100,100,77,Not in shortage,NNNNNN,39.3
+2523,Dental Practitioners,12,11,11,5,40,73,95,Yes,9,100,100,100,100,100,In shortage,NSSSSS,41.4
+2524,Occupational Therapists,27,34,24,22,31,73,79,Yes,31,100,100,100,100,100,In shortage,SSSSSS,39.6
+2525,Physiotherapists,43,34,44,55,37,90,87,Yes,44,100,100,100,100,100,In shortage,SSSSSS,41.1
+2526,Podiatrists,24,24,24,40,15,65,93,Yes,9,100,100,100,100,100,In shortage,SSSSSS,41.5
+2527,Audiologists and Speech Pathologists \ Therapists,29,34,29,39,15,47,94,No,9,100,100,100,100,100,In shortage,SSSSSS,38.4
+2531,General Practitioners and Resident Medical Officers,48,48,46,51,43,47,87,Yes,9,100,100,100,100,99,In shortage,RSSSSS,39.3
+2535,Surgeons,23,31,41,10,15,83,87,Yes,19,100,100,100,100,100,In shortage,NSSSSS,39.4
+2539,Other Medical Practitioners,36,13,41,33,58,50,78,Yes,18,100,100,100,100,96,In shortage,RSSSSS,39.3
+2541,Midwives,42,34,48,33,46,74,96,Yes,9,100,100,100,100,100,In shortage,RSSSSS,32.6
+2542,Nurse Educators and Researchers,62,53,34,88,66,62,66,Yes,9,100,100,100,100,100,Not in shortage,NNSSNN,28.1
+2543,Nurse Managers,49,31,57,50,56,26,55,Yes,9,50,98,95,68,68,Not in shortage,NNNNNN,32.4
+2544,Registered Nurses,37,34,34,30,50,63,88,Yes,20,100,100,100,100,100,In shortage,NSSSSS,32.6
+2611,ICT Business and Systems Analysts,91,88,84,93,88,25,28,No,9,15,83,58,26,23,Not in shortage,NSNNNN,28.8
+2612,Multimedia Specialists and Web Developers,89,69,96,96,85,2,10,No,9,0,80,51,12,12,Not in shortage,NSSNNN,29.0
+2613,Software and Applications Programmers,97,90,90,87,99,5,5,No,9,0,80,50,12,12,Not in shortage,SSSSNN,29.0
+2621,"Database and Systems Administrators, and ICT Security Specialists",88,76,89,82,96,16,8,No,22,0,81,52,12,12,Not in shortage,NSNNNN,26.9
+2631,Computer Network Professionals,84,69,87,81,86,35,18,No,30,22,86,66,32,17,Not in shortage,NSSNNN,27.3
+2632,ICT Support and Test Engineers,93,87,90,94,88,21,29,No,33,10,82,55,22,12,Not in shortage,NNNNNN,27.4
+2633,Telecommunications Engineering Professionals,71,61,82,85,56,27,22,No,34,13,89,73,24,12,Not in shortage,NNNNNN,24.8
+2712,Judicial and Other Legal Professionals,49,48,49,20,75,9,33,Yes,9,50,98,95,68,68,Not in shortage,NNNNNN,25.4
+2713,Solicitors,58,48,57,58,68,10,44,Yes,9,50,96,91,58,58,In shortage,NNSSSS,23.5
+272111,Careers counsellor,74,54,80,96,67,18,82,No,27,55,94,85,61,54,Not in shortage,NNNNNN,30.4
+272112,Drug and alcohol counsellor,54,54,44,57,,20,62,No,9,40,97,92,55,53,Not in shortage,NNNNNN,30.4
+272113,Family counsellor,46,54,44,73,15,4,63,No,9,16,98,95,51,51,Not in shortage,NNNNNN,30.4
+272114,Rehabilitation counsellor,46,54,44,73,15,8,67,No,9,25,98,95,57,56,Not in shortage,NNNNNN,30.4
+272115,Student counsellor,67,54,44,96,67,18,82,No,27,55,95,88,61,54,Not in shortage,NNNNNN,30.4
+272199,Other counsellor,61,54,44,80,58,9,76,No,20,36,95,87,44,41,Not in shortage,NNNNNN,30.4
+2722,Ministers of Religion,53,38,13,86,65,15,67,No,9,36,97,91,53,52,Not in shortage,NNNNNN,24.7
+2723,Psychologists and Psychotherapists,64,68,70,69,46,18,73,Yes,9,50,95,88,56,56,In shortage,SSSSSS,36.3
+272311,Clinical psychologist,67,68,70,68,51,11,71,Yes,9,50,95,87,56,56,In shortage,SSSSSS,36.3
+272312,Educational psychologist,65,68,70,73,44,27,77,Yes,9,65,97,91,70,66,In shortage,SSSSSS,36.3
+272313,Organisational psychologist,73,68,70,82,75,4,31,Yes,9,50,93,83,56,56,In shortage,SSSSSS,36.3
+272399,Other psychologist,63,68,70,67,41,19,70,Yes,9,50,95,89,56,56,In shortage,SSSSSS,36.3
+2724,Social Professionals,87,73,88,100,72,27,40,No,9,29,87,67,38,35,Not in shortage,NNNNNN,23.4
+2725,Social Workers,53,44,44,73,41,21,85,No,9,62,98,95,73,71,Not in shortage,NNSSNN,34.7
+272613,Welfare worker,54,58,51,82,15,35,84,No,9,83,99,98,87,84,Not in shortage,NNNNNN,32.5
+3111,Agricultural Technicians,46,61,39,26,57,47,43,No,72,65,99,98,80,44,In shortage,SSSSSS,8.1
+3112,Medical Technicians,26,32,41,17,15,80,61,No,62,100,100,100,100,75,Not in shortage,NNNNNN,22.0
+311212,Cardiac technician,22,32,26,19,15,77,80,No,30,100,100,100,100,100,Not in shortage,NNNNNN,22.0
+311213,Medical laboratory technician,36,32,49,26,,52,31,No,83,61,100,100,87,27,Not in shortage,NNNNNN,22.0
+311215,Pharmacy technician,49,32,48,62,53,54,69,No,71,98,100,100,99,61,Not in shortage,NNNNNN,22.0
+3113,Primary Products Inspectors,27,48,29,19,15,62,39,No,46,83,100,100,97,75,Not in shortage,NNNNNN,7.7
+3114,Science Technicians,53,59,50,27,66,69,45,No,89,99,100,100,99,25,Not in shortage,NNNNNN,9.9
+312111,Architectural draftsperson,61,80,55,72,31,21,28,No,46,10,92,81,21,12,Not in shortage,NNNNNN,15.0
+312112,Building associate,49,80,44,26,46,82,48,No,63,100,100,100,100,63,Not in shortage,NNNNNN,15.0
+312113,Building inspector,50,80,44,28,44,49,42,Partly,46,66,99,97,78,55,Not in shortage,NNNNNN,15.0
+312114,Construction estimator,69,80,44,81,58,7,13,No,38,0,88,71,12,12,Not in shortage,NNNNNN,15.0
+312116,Surveying technician,61,80,44,70,42,48,25,No,69,47,96,89,54,12,Not in shortage,NNNNNN,15.0
+3122,Civil Engineering Draftspersons and Technicians,57,59,44,68,52,23,33,No,47,16,94,86,32,19,In shortage,SSSSSS,12.9
+3123,"Electrical Engineering Draftspersons, Technicians",63,76,41,82,53,30,20,No,49,15,92,80,26,12,In shortage,SNNNMS,14.0
+3124,"Electronic Engineering Draftspersons, Technicians",63,73,65,67,46,39,16,No,60,26,93,83,35,12,In shortage,NNNNSS,12.6
+3125,"Mechanical Engineering Draftspersons, Technicians",54,64,39,65,41,40,25,No,47,36,96,91,52,29,In shortage,NSSSSS,12.9
+3126,Safety Inspectors,30,56,29,21,15,46,51,No,66,70,100,100,94,55,Not in shortage,NNNNNN,14.6
+3129,Other Building and Engineering Technicians,52,44,39,62,51,50,32,No,70,59,98,95,71,32,Not in shortage,NNSNNN,16.4
+3131,ICT Support Technicians,88,82,81,95,86,36,34,No,46,38,88,70,46,23,Not in shortage,NNNNNN,20.2
+3312,Carpenters and Joiners,3,9,7,11,15,90,59,Partly,74,100,100,100,100,63,In shortage,SSSSSS,11.6
+3411,Electricians,20,6,20,44,15,87,53,Yes,60,100,100,100,100,76,In shortage,SSSSSS,13.9
+3423,Electronics Trades Workers,50,61,34,62,39,70,36,No,65,93,100,99,96,49,Not rated,,9.1
+3513,Chefs,34,38,34,45,15,74,66,No,42,100,100,100,100,92,Not rated,,15.2
+3611,Animal Attendants and Trainers,19,13,10,46,15,82,65,No,65,100,100,100,100,74,Not in shortage,NNNNNN,12.8
+3613,Veterinary Nurses,22,38,10,9,33,92,69,No,61,100,100,100,100,85,Not in shortage,NSSSSN,11.3
+3622,Gardeners,6,11,16,4,15,42,2,No,94,17,100,100,100,18,Not rated,,11.0
+3932,Clothing Trades Workers,21,29,11,6,41,49,23,No,51,48,100,100,99,60,Not rated,,5.9
+3993,"Gallery, Library and Museum Technicians",63,73,61,73,39,73,43,No,58,100,100,100,100,47,Not in shortage,NNNNNN,10.6
+3995,Performing Arts Technicians,42,16,55,43,51,56,51,No,57,86,100,100,93,67,Not in shortage,NNNNNN,10.5
+3999,Other Miscellaneous Technicians and Trades Workers,27,34,29,36,15,61,94,No,46,100,100,100,100,96,Not rated,,16.6
+4111,Ambulance Officers and Paramedics,19,26,27,18,15,94,93,Yes,51,100,100,100,100,100,In shortage,NNSSSS,27.4
+411211,Dental hygienist,4,5,12,11,15,81,92,Yes,34,100,100,100,100,100,In shortage,NSSSSS,19.7
+411214,Dental therapist,4,5,12,11,15,81,92,Yes,34,100,100,100,100,100,In shortage,NSSSSS,19.7
+4113,Diversional Therapists,26,56,24,12,15,72,88,No,58,100,100,100,100,90,Not in shortage,SSSNNN,28.9
+4114,Enrolled and Mothercraft Nurses,14,27,26,4,15,66,68,Yes,47,100,100,100,100,87,Shortage in regions only,SSSSRR,27.8
+4116,Massage Therapists,1,3,13,1,15,83,69,No,50,100,100,100,100,91,Not in shortage,NNNNNN,26.4
+4117,Welfare Support Workers,55,64,51,85,15,36,76,No,26,77,99,96,82,71,Not in shortage,NNNNNN,20.6
+4211,Child Carers,28,13,20,49,35,72,57,Partly,48,100,100,100,100,84,In shortage,SSSSSS,9.1
+4221,Education Aides,41,38,29,53,,59,57,No,53,96,100,100,98,75,Not in shortage,NNNNNN,12.6
+4231,Aged and Disabled Carers,16,16,34,8,,89,62,No,64,100,100,100,100,77,In shortage,SSSSSS,27.6
+4232,Dental Assistants,18,44,12,10,15,71,73,No,43,100,100,100,100,93,Not in shortage,SSNNNN,29.6
+4233,Nursing Support and Personal Care Workers,13,27,10,2,32,75,49,No,50,100,100,100,100,80,Not in shortage,SNSSNN,30.6
+4234,Special Care Workers,39,22,34,82,15,61,75,No,49,100,100,100,100,87,Not in shortage,NNNNNN,18.6
+4311,Bar Attendants and Baristas,34,24,39,54,15,64,58,No,82,100,100,100,100,45,Not in shortage,NNNNNN,13.5
+4312,Cafe Workers,27,22,29,51,15,53,53,No,84,82,100,100,97,36,Not rated,,13.4
+4314,Hotel Service Managers,54,68,26,55,58,60,62,No,51,100,100,100,100,65,Not in shortage,NNNNNN,14.4
+4315,Waiters,43,31,44,83,15,80,64,No,70,100,100,100,100,67,Not in shortage,NNRNNN,13.6
+4319,Other Hospitality Workers,24,32,44,11,15,52,66,No,92,94,100,100,99,35,Not rated,,13.3
+4411,Defence Force Members - Other Ranks,33,7,24,39,60,72,79,No,37,100,100,100,100,98,Not rated,,15.5
+4412,Fire and Emergency Workers,9,9,16,13,15,89,58,Yes,57,100,100,100,100,82,Not in shortage,NNNNNN,15.1
+4413,Police,35,29,10,39,60,72,79,Yes,37,100,100,100,100,98,Not in shortage,NNNNNN,15.0
+4421,Prison Officers,24,24,10,23,45,62,73,Yes,51,100,100,100,100,85,Not in shortage,NNNNNN,13.3
+4422,Security Officers and Guards,29,44,24,38,15,65,68,Yes,88,100,100,100,100,61,Not in shortage,NSSSNN,13.7
+4511,Beauty Therapists,27,44,16,16,37,74,91,No,57,100,100,100,100,92,In shortage,NSSSSS,14.0
+4514,"Gallery, Museum and Tour Guides",73,76,50,94,,35,57,No,72,58,94,86,64,29,In shortage,NSSSSS,11.5
+4516,Tourism and Travel Advisers,94,99,92,74,98,10,39,No,9,2,80,51,15,13,In shortage,NSSSSS,10.9
+4518,Other Personal Service Workers,56,26,26,99,66,36,80,No,58,81,99,97,85,59,Not in shortage,NNNNNN,15.4
+4521,Fitness Instructors,26,34,34,27,15,87,79,No,31,100,100,100,100,100,Not in shortage,NNNNNN,15.2
+4522,Outdoor Adventure Guides,39,44,34,60,15,65,68,No,66,100,100,100,100,71,In shortage,NNNNSS,13.6
+4523,"Sports Coaches, Instructors and Officials",40,48,61,33,15,59,33,No,28,74,100,100,89,78,In shortage,NNNNNS,13.6
+4524,Sportspersons,31,11,27,72,15,78,54,No,9,100,100,100,100,100,Not in shortage,NNNNNN,14.8
+5111,"Contract, Program and Project Administrators",75,82,82,66,70,14,16,No,28,0,86,65,12,12,Not in shortage,NSNNNN,20.9
+5121,Office Managers,64,71,76,52,55,45,62,No,9,78,98,95,81,75,Not in shortage,NNNNNN,10.8
+5122,Practice Managers,71,64,88,67,61,34,58,No,9,58,95,87,63,59,Not in shortage,NNNNNN,22.3
+5211,Personal Assistants,86,90,88,84,71,33,53,No,31,51,91,77,57,43,Not in shortage,NNNNNN,-1.3
+5212,Secretaries,90,94,95,71,88,30,65,No,46,58,92,79,63,44,Not in shortage,NNNNNN,-2.4
+5311,General Clerks,95,97,96,77,91,32,43,No,68,41,88,70,48,18,Not in shortage,NNNNNN,20.4
+5411,Call or Contact Centre Workers,100,99,95,100,98,41,39,No,9,51,90,76,58,52,Not in shortage,NNNNNN,11.2
+5412,Information Officers,99,93,93,96,96,36,52,No,45,55,91,77,60,38,Not in shortage,NNNNNN,11.5
+5421,Receptionists,90,93,93,75,89,28,63,No,52,53,91,76,59,39,Not in shortage,NNNNNN,12.3
+5511,Accounting Clerks,92,97,99,79,79,13,31,No,36,0,80,50,12,12,Not in shortage,NNNNNN,8.9
+5512,Bookkeepers,87,96,84,79,79,13,31,No,36,0,81,53,12,12,Not in shortage,NNNNNN,7.9
+5521,Bank Workers,74,85,95,86,33,41,74,No,79,83,98,94,85,41,Not in shortage,NNNNNN,10.8
+5522,Credit and Loans Officers,89,95,96,84,71,6,53,No,9,9,82,55,20,19,Not in shortage,NNNNNN,11.0
+5523,"Insurance, Money Market and Statistical Clerks",99,95,99,96,87,9,24,No,39,0,80,50,12,12,Not in shortage,NNNNNN,11.4
+5911,Purchasing and Supply Logistics Clerks,74,88,73,72,62,45,37,No,59,55,94,85,60,24,Not in shortage,NNNNNN,12.5
+5991,Conveyancers and Legal Executives,57,78,70,12,65,9,31,Partly,9,15,94,85,31,31,Not in shortage,NNNNNN,9.9
+5992,Court and Legal Clerks,61,54,70,46,66,14,46,No,44,14,93,82,25,17,Not in shortage,NNNNNN,10.4
+5994,Human Resource Clerks,91,99,96,69,88,27,47,No,35,36,87,68,44,31,Not in shortage,NNNNNN,15.0
+5999,Other Miscellaneous Clerical and Administrative Workers,93,95,98,77,91,32,43,No,68,41,88,70,48,18,Not in shortage,NNNNNN,13.9
+6112,Insurance Agents,85,89,88,73,80,18,52,No,30,27,87,67,36,29,Not in shortage,NSNNNN,6.8
+6113,Sales Representatives,98,90,84,99,97,40,48,No,34,58,92,79,63,44,Not in shortage,NNNNNN,6.6
+6121,Real Estate Sales Agents,70,73,55,70,75,28,53,Yes,32,50,94,85,56,56,Not in shortage,NNNNNN,15.6
+612113,Real estate principal,71,73,55,80,73,22,53,Yes,9,50,94,84,56,56,Not in shortage,NNNNNN,15.6
+6211,Sales Assistants (General),78,64,65,91,82,62,77,No,77,100,100,100,100,52,Not rated,,10.1
+6214,Pharmacy Sales Assistants,70,78,65,63,65,64,80,No,74,100,100,100,100,57,Not in shortage,NNNNNN,10.4
+6219,Other Sales Assistants and Salespersons,82,69,65,91,82,62,77,No,77,100,100,100,100,52,Not rated,,9.0
+6311,Checkout Operators and Office Cashiers,72,79,70,89,54,44,50,No,86,65,95,89,69,18,Not rated,,7.8
+6391,Models and Sales Demonstrators,62,53,52,95,42,62,36,No,66,81,98,96,84,27,Not rated,,6.6
+6392,Retail and Wool Buyers,69,59,70,67,,26,57,No,9,44,93,84,51,48,Not rated,,8.0
+6394,Ticket Salespersons,88,78,82,97,85,33,72,No,56,69,94,85,73,48,Not rated,,6.0
+7122,"Drillers, Miners and Shot Firers",10,24,13,6,15,63,33,No,85,79,100,100,100,26,Not rated,,13.1
+7211,"Agricultural, Forestry and Horticultural Plant Operators",11,26,4,18,15,79,30,No,100,100,100,100,100,13,Not rated,,-0.4
+7219,Other Mobile Plant Operators,9,13,12,18,15,85,77,No,93,100,100,100,100,44,Not rated,,4.0
+7411,Storepersons,32,48,38,25,15,84,54,No,87,100,100,100,100,37,Not rated,,12.5
+8211,Building and Plumbing Labourers,6,4,1,3,40,82,55,No,89,100,100,100,100,34,Not rated,,7.0
+8219,Other Construction and Mining Labourers,9,9,1,3,40,82,55,No,89,100,100,100,100,34,Not rated,,5.8
+8311,Food and Drink Factory Workers,6,16,9,6,15,76,32,No,90,99,100,100,100,21,Not rated,,2.2
+8411,Aquaculture Workers,27,34,26,40,15,83,38,No,95,100,100,100,100,17,Not rated,,14.0
+8415,Livestock Farm Workers,13,13,4,40,15,83,38,No,95,100,100,100,100,17,Not rated,,-3.3
+8416,Mixed Crop and Livestock Farm Workers,17,24,2,21,33,82,38,No,93,100,100,100,100,19,Not rated,,-4.5
+8419,"Other Farm, Forestry and Garden Workers",9,26,2,11,15,58,10,No,92,49,100,100,100,19,Not rated,,5.9
+8513,Kitchenhands,10,20,7,17,15,61,27,No,93,71,100,100,100,18,Not rated,,11.6
+8999,Other Miscellaneous Labourers,19,13,46,10,15,75,23,No,98,88,100,100,100,15,Not rated,,6.9
